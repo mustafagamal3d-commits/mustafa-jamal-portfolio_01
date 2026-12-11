@@ -1,0 +1,33 @@
+{
+  "back": "Tous les articles",
+  "blocks": [
+    "Guide de processus · ~2 minutes",
+    "Combien de temps prend un modèle 3D ? (Du bref au rendu final)",
+    "\"Combien de temps cela prendra-t-il ?\" » est la deuxième question que se pose chaque client, juste après le prix. Voici la réponse courte : cela dépend du produit et de ce dont vous avez besoin à la fin, mais le processus comprend toujours les mêmes cinq étapes.",
+    "Étape 1 : Le brief (1 jour)",
+    "Nous avons besoin du produit lui-même : des photos sous tous les angles, des dimensions réelles, des couleurs et des matériaux, et les clichés dont vous avez besoin à la fin. Un bon brief est le plus gros gain de temps de tout le projet : la plupart des retards commencent ici, pas dans le travail 3D.",
+    "Étape 2 : Modélisation (la plus grande variable)",
+    "C'est là que passe le temps. Un produit propre et simple – une bouteille, un pot, un haut-parleur – se modélise en quelques jours. Un produit avec des pièces mobiles, des courbes complexes ou un intérieur qui doit être montré prend plus de temps. La précision est importante : un modèle construit aux dimensions réelles peut être réutilisé pour les rendus, l'animation, la RA et <a href=\"/services\">impression 3D</a>. Un modèle précipité ne le peut pas.",
+    "Étape 3 : Matériaux et éclairage (1 à 3 jours)",
+    "Ce sont les matériaux qui donnent au rendu un aspect réel : du verre qui se réfracte, du métal brossé qui capte la lumière, du tissu au tissage visible. Ensuite, l'éclairage est construit : lumière de studio pour le commerce électronique, lumière chaleureuse de style de vie pour une pièce, lumière dramatique pour une publicité cinématographique. C'est également l'étape où le look est approuvé, avant que quoi que ce soit ne soit rendu avec une qualité optimale.",
+    "Étape 4 : Rendu",
+    "Le temps de rendu dépend de la résolution et du réalisme. Les images des silos de commerce électronique s'affichent rapidement ; une image fixe de héros 8K ou une animation cinématique de 30 secondes prend beaucoup plus de temps, car chaque image est rendue individuellement. L'animation est toujours le livrable le plus long de tout projet - c'est pourquoi un spot de 15 secondes et une publicité de 30 secondes ont des prix <a href=\"/blog/how-much-does-3d-product-animation-cost.html\"> différents</a>.",
+    "Étape 5 : Révisions (inclus : 2 tours)",
+    "Chaque projet comprend deux cycles de révision (un cycle de révision signifie un ensemble groupé de modifications envoyées ensemble – et non une seule modification à la fois). Le premier tour couvre généralement l’encadrement, l’éclairage et les matériaux ; le second peaufine les détails. Les cycles supplémentaires sont définis dans les <a href=\"/services\"><strong>services convenus</strong></a> — c’est pourquoi verrouiller le brief tôt permet d’éviter les retards et les reprises.",
+    "Qu’est-ce qui le rend plus rapide – ou plus lent",
+    "<strong>Plus rapide : </strong> photos de référence complètes, dimensions réelles, matériaux approuvés au plus tôt, un décideur à vos côtés.",
+    "<strong>Plus lent : </strong> dimensions manquantes, \"nous déciderons de la couleur plus tard\", de nouveaux plans demandés après le rendu et les commentaires de cinq personnes à la fois.",
+    "Délais typiques (à titre indicatif et non comme promesse)",
+    "<strong>Produit unique, pack e-commerce (modèle + images de silo) :</strong> généralement 3 à 5 jours ouvrables après réception d'un brief complet. Le chronomètre démarre lorsque nous avons le brief complet : des photos sous tous les angles, dimensions réelles, couleurs et matériaux.",
+    "<strong>Meuble avec un ensemble de pièces :</strong> environ une à deux semaines.",
+    "<strong>Animation cinématographique (15 à 30 s) :</strong> deux à trois semaines, car l'animation et le rendu prennent le plus de temps.",
+    "Le calendrier exact est confirmé dans le devis, avant le début des travaux – jamais après.",
+    "<strong>Besoin d'une date, pas d'une supposition ?</strong> Envoyez votre produit et votre date limite, et nous vous confirmerons un calendrier réel dans le devis. <a href=\"/contact.html\">Démarrer un projet</a>."
+  ],
+  "alts": [
+    "Pipeline de production 3D — du rendu bref au rendu final"
+  ],
+  "title": "Combien de temps prend un modèle 3D ? (Du bref au rendu final)",
+  "excerpt": "Combien de temps prend un modèle 3D, étape par étape (brèvement, modélisation, matériaux, éclairage, rendu et révisions) et qu'est-ce qui le rend plus rapide ou plus lent.",
+  "label": "Guide de processus · ~2 minutes"
+}

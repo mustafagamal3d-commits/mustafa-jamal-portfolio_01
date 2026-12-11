@@ -1,0 +1,30 @@
+{
+  "back": "Alle Artikel",
+  "blocks": [
+    "E-Commerce-Leitfaden · ~2 Minuten",
+    "3D-Renderings vs. Produktfotografie für Amazon und Shopify",
+    "Wenn Sie auf Amazon oder Shopify verkaufen, sind Ihre Bilder Ihr Verkäufer. Die Frage ist, wie man sie erstellt: ein Fotoshooting oder 3D-Renderings? Hier ist der ehrliche Vergleich.",
+    "Aufwand im Vergleich",
+    "Ein Fotoshooting bedeutet Studio, Fotograf, Stylist und den Versand Ihres Produkts hin und zurück – und jede neue Farbe bedeutet ein neues Muster und ein neues Setup. Das <a href=\"/services#service-ecommerce\"><strong>Launch Pack</strong></a> umfasst das Modell, insgesamt 5 Silo-Renderings in Ihrer Hauptfarbe, das Modell in 2 Farbvarianten und nur GLB. Das <strong><a href=\"/services#service-ecommerce\">Full Pack</a></strong> ergänzt eine Lifestyle-Szene, Makro-Nahaufnahmen und USDZ. Die 5 Silobilder, die 2 Farbvarianten und die GLB-Datei gehören also zu einem gemeinsamen <a href=\"/services#service-ecommerce\">E-Commerce-Leistungsumfang</a>. Für ein einzelnes Produkt in einer einzigen Farbe kann ein Fotoshooting einfacher sein; 3D spielt seine Stärken bei Farbvarianten, weiteren Varianten oder einem großen Katalog aus. (Den vollständigen Leistungsumfang finden Sie auf der <a href=\"/services\">Leistungsseite</a>.) Danach eine neue Farbgebung? Ein erneutes Rendern, kein erneutes Shooting.",
+    "Konsistenz",
+    "Amazon verlangt, dass das Hauptbild einen reinweißen Hintergrund (RGB 255, 255, 255) hat, wobei das Produkt mindestens 85 % des Rahmens ausfüllt – und inkonsistente Weißtöne und Beleuchtung im gesamten Katalog beeinträchtigen den Eintrag. In 3D sind die Beleuchtung, der Winkel und der reinweiße Hintergrund (RGB 255) in Ihrem gesamten Katalog identisch – 10 oder 200 Produkte. Die Fotografie variiert von Aufnahme zu Aufnahme: anderes Licht, andere Schatten, andere Weißtöne.",
+    "Eine Warnung zum Hauptbild: Die schriftliche Regelung von Amazon verlangt für das Hauptbild ein professionelles Foto des tatsächlichen Produkts und verbietet Illustrationen und Modelle. 3D-Renderings werden nicht ausdrücklich genannt und die Verkäufer sind sich nicht einig, ob fotorealistische Renderings dort akzeptiert werden. 3D-Renderings sind sicher und Standard für sekundäre Bilder, A+-Inhalte und 3D-Ansichten – schauen Sie sich jedoch den Styleguide Ihrer Kategorie in Seller Central an, bevor Sie sich auf ein Rendering für das Hauptbild verlassen.",
+    "Variationen",
+    "Hier gewinnt 3D eindeutig. Mit einem Modell erhalten Sie jede Farbe, jeden Winkel, jede Beschriftungssprache – und die AR-Dateien (<a href=\"/blog/glb-vs-usdz.html\">GLB und USDZ</a>), mit denen Kunden das Produkt aus der Auflistung in ihrem Zimmer platzieren können. Fotografie gibt Ihnen ein Shooting; 3D gibt Ihnen ein System.",
+    "Geschwindigkeit",
+    "Die Planung eines Fotoshootings dauert Wochen und die Aufnahme Tage. Ein einmal erstelltes 3D-Modell erzeugt innerhalb weniger Stunden neue Bilder. Benötigen Sie einen Infografik-Winkel, einen transparenten Ausschnitt oder eine Lifestyle-Szene für die Markteinführung nächste Woche? Es stammt vom gleichen Modell.",
+    "Wenn die Fotografie immer noch gewinnt",
+    "Die Ausnahme: Wenn das Verkaufsargument Ihres Produkts ein echtes Material ist, das schwer zu reproduzieren ist – handgemachte Textur, Naturstein, Lebensmittel – kann Fotografie immer noch die bessere Wahl sein. Und einige Marktplätze und Kunden vertrauen Fotos für bestimmte Kategorien einfach mehr. Die richtige Antwort hängt von Ihrem Produkt ab, nicht von der Ideologie.",
+    "Das Endergebnis",
+    "Für die meisten physischen Produkte – Kosmetika, Elektronik, Möbel, Verpackungen – sind 3D-Renderings pro Bild oft effizienter, perfekt konsistent, flexibel anpassbar und AR-fähig. Die Fotografie gewinnt bei einmaligen, texturkritischen Aufnahmen. Viele Marken nutzen mittlerweile beides: 3D für den Katalog und Fotografie für die Lifestyle-Aufnahme des Hero-Produkts.",
+    "<strong>Möchten Sie Renderings für Ihre Angebote?</strong> MJ Studio erstellt Amazon- und Shopify-fähige 3D-Pakete aus einem einzigen Modell – Silobilder, Lifestyle-Szenen und AR-Dateien, die im Full Pack (GLB + USDZ) enthalten sind; Das Launch Pack enthält GLB. <a href=\"/services#service-ecommerce\">Siehe E-Commerce-Visualisierung</a> oder <a href=\"/contact.html\">Starten Sie ein Projekt</a>.",
+    "Entdecken Sie <a href=\"/services#service-ecommerce\">e-Commerce-Visualisierungsdienste</a> und sehen Sie sich unser <a href=\"/projects/ecommerce-white-background-renders/\">Amazon- und Shopify-Projekt</a> an."
+  ],
+  "alts": [
+    "E-Commerce-3D-Produkt-Renderings für Amazon- und Shopify-Angebote",
+    "Sheabutterprodukt – 3D-Packshot mit weißem Hintergrund"
+  ],
+  "title": "3D-Renderings vs. Produktfotografie für Amazon und Shopify",
+  "excerpt": "3D-Renderings oder ein Fotoshooting für Ihre Amazon- und Shopify-Angebote? Aufwand, Konsistenz, Variationen und AR – nebeneinander verglichen.",
+  "label": "E-Commerce-Leitfaden · ~2 Minuten"
+}

@@ -1,0 +1,43 @@
+{
+  "back": "Tüm makaleler",
+  "blocks": [
+    "3D Yazdırma Kılavuzu · ~3 dakika",
+    "Ürün Markalarında 3D Baskı Nasıl Çalışır? (3D Modelden Bitmiş Parçaya)",
+    "3D baskı, dijital bir 3D modeli katman katman fiziksel bir nesneye dönüştürür. Bir ürün markası için bu, bir kalıba, üretim çalışmasına veya tam üretim siparişine başlamadan önce bir ürünün gerçek versiyonunu elinizde tutmanın en hızlı yoludur.",
+    "3D baskı aslında ne işe yarar?",
+    "Yazdırma üç şey için en iyisidir: <strong>prototipler</strong> (şekli, boyutu ve parçaların nasıl oturduğunu kontrol etmek için gerçek bir nesne), <strong>özel parçalar</strong> (geleneksel üretim için alet edilmesi çok pahalı olabilecek tek seferlik veya sipariş üzerine yapılmış parçalar) ve <strong>küçük partiler</strong> (bir bir kalıbın üretimin değerinden çok daha pahalıya mal olacağı kısa çalışma).",
+    "Seri üretim değil. En düşük birim maliyetle binlerce aynı birime ihtiyacınız varsa geleneksel üretim hâlâ doğru yanıttır. Baskı bundan önceki aşama için veya \"birkaç\"ın tüm sipariş olduğu ürünler içindir.",
+    "Göndermeniz gerekenler",
+    "İki başlangıç noktası var ve her ikisi de sorun değil: <strong>zaten bir 3D modeliniz var</strong> — gönderin, baskıya hazır olup olmadığını kontrol edelim ve olmayanı düzeltelim; veya <strong>henüz bir modeliniz yok</strong> — tüm açılardan ve gerçek boyutlarda fotoğraflar gönderin ve modeli, render için bir model oluşturduğumuz gibi sıfırdan oluşturalım.",
+    "Gerçek boyutlar burada isteğe bağlı değildir. Bir render her boyutta görünebilir; Basılı bir parçanın gerçek dünyaya sığması gerekiyor, dolayısıyla ölçümlerin gerçek olması gerekiyor.",
+    "Bir modeli baskıya hazır hale getiren şey nedir?",
+    "Güzel bir şekilde oluşturulan bir model, otomatik olarak yazdırılan bir model değildir. Bir dosya yazıcıya gitmeden önce dört şeyin doğru olması gerekir:",
+    "<strong>Su geçirmez</strong> — yüzeyde delik veya boşluk yoktur. Bir yazıcının açıklığı olan bir kabuğa değil, kapalı, sağlam bir birime ihtiyacı vardır.",
+    "<strong>Doğru ölçek</strong> — model gerçek boyutta, gerçek birimlerle oluşturulmuştur. 10 cm’lik bir kısım 10 mm değil 10 cm olarak basılmalıdır.",
+    "<strong>Duvar kalınlığı</strong> — Ekranda güzel görünen ince duvarlar, baskı sırasında çökebilir. Her duvarın malzeme ve yazıcı için minimum bir kalınlığa ihtiyacı vardır.",
+    "<strong>Temiz topoloji</strong> — üst üste binen yüzler veya başıboş geometri içermeyen düzenli bir ağ, böylece yazıcı yazılımı dosyayı hatasız okur.",
+    "Bu, işin çoğu insanın hiç görmediği kısmıdır ve ilk denemede baskının çalışıp çalışmayacağını belirleyen kısımdır.",
+    "Süreç, adım adım",
+    "<strong>Model</strong> — fotoğraflarınız ve boyutlarınıza göre yeni oluşturuldu veya mevcut modeliniz kontrol edilip onarıldı.",
+    "<strong>STL dosyası</strong> — model, yazıcıların okuduğu dosya formatı olan STL olarak dışa aktarılır. Bu, herhangi bir yazdırma servisine gönderebileceğiniz dosyadır.",
+    "<strong>Baskı</strong> — yazıcı, seçtiğiniz malzemede parçayı katman katman oluşturur.",
+    "<strong>Finishing</strong> — destek malzemesi kaldırıldı, yüzeyler temizlendi ve pürüzsüzleştirildi ve parça gerçek boyutlara göre kontrol edildi.",
+    "Kapsam seçenekleri",
+    "<strong>Mevcut bir modeli baskı için optimize etme:</strong> <a href=\"/services\">su geçirmezlik, doğru ölçek, duvar kalınlığı ve temiz topoloji kontrolüyle baskıya hazır dosya hazırlığı</a>.",
+    "<strong>Yeni baskıya hazır model, standart karmaşıklık:</strong> <a href=\"/services\">fotoğraf ve ölçülere göre modelleme ve baskıya hazır STL teslimi</a>.",
+    "<strong>Yeni baskıya hazır model, karmaşık</strong> (hareketli parçalar, ince detaylar veya gösterilmesi gereken bir iç mekan): <a href=\"/services\">ayrıntılı modelleme, iç yapının hazırlanması ve baskıya hazır dosya teslimi</a>.",
+    "Kapsam, iş başlamadan önce teklifte onaylanır; daha sonra değil.",
+    "Yazdırmanın ne zaman anlamlı olduğu ve ne zaman olmadığı",
+    "<strong>Baskı, </strong> test etmek veya bir alıcıya göstermek için bir prototipe ihtiyacınız olduğunda, parça özel veya düşük hacimli olduğunda veya bir kalıp sipariş etmeden önce fiziksel bir numuneye ihtiyaç duyduğunuzda doğru çağrıdır.",
+    "<strong>Bu doğru bir çağrı değil</strong> binlerce birime ihtiyacınız var, parça hiçbir yazıcının sunmadığı bir malzemeden yapılmış olmalı veya hacim olarak birim maliyet hızdan daha önemli. Bu durumda, aynı 3D model yine de yardımcı olur; bu, üreticinin çalıştığı dosyadır ve gerçek üretim düzenlenirken size ürün sayfasının görsellerini verir.",
+    "Ne elde edeceksin",
+    "Dosyalar sizin: Her yerde yazdırmaya hazır STL dosyası ve kaynak 3D modeli. Model gerçek boyutlarda oluşturulduğundan, aynı dosya fotogerçekçi görseller ve AR için yeniden kullanılabilir; prototip, ürün sayfası ve \"odanızda görün\" görünümü tek bir modelden gelebilir.",
+    "<strong>Elinizde tutmak istediğiniz bir parça mı var?</strong> Modelinizi veya fotoğraflarınızı ve boyutlarınızı gönderin; herhangi bir iş başlamadan önce baskıya hazır olup olmadığını ve maliyetinin ne kadar olduğunu onaylayalım. <a href=\"/contact\">Bir proje başlatın</a>."
+  ],
+  "alts": [
+    "3D yazıcı beyaz bir prototip yazdırıyor"
+  ],
+  "title": "Ürün Markalarında 3D Baskı Nasıl Çalışır? (3D Modelden Bitmiş Parçaya)",
+  "excerpt": "Bir ürün markası için 3D baskı nasıl çalışır? Ne gönderilmeli, bir modeli baskıya hazır hale getiren şey nedir, maliyeti nedir ve sonunda ne elde edersiniz?",
+  "label": "3D Yazdırma Kılavuzu · ~3 dakika"
+}

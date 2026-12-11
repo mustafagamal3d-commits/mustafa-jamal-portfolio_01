@@ -1,0 +1,30 @@
+{
+  "back": "Alle Artikel",
+  "blocks": [
+    "AR-Guide · ~2 Minuten",
+    "Was ist AR und wie steigert es den Möbelverkauf?",
+    "Der Hauptgrund, warum Menschen keine Möbel online kaufen, ist einfach: Sie können nicht sagen, ob sie passen. Wird das Sofa den Raum verschlucken? Wird die Farbe mit dem Boden kollidieren? Augmented Reality (AR) beantwortet diese Frage, bevor der Kunde bezahlt – und deshalb setzen Möbelmarken sie schnell ein.",
+    "Was AR eigentlich ist",
+    "AR ermöglicht es einem Kunden, sein Telefon auf sein Wohnzimmer zu richten und dort ein maßstabsgetreues 3D-Modell Ihres Sofas, Tisches oder Bettes zu sehen – in der richtigen Größe, der richtigen Farbe, dem richtigen Stoff. Auf unterstützten Telefonen muss keine App installiert werden: Auf dem iPhone wird sie über die Produktseite geöffnet, auf Android ist ein Gerät erforderlich, das ARCore unterstützt. Beachten Sie, dass In-App-Browser (Instagram, Facebook) manchmal das Öffnen von AR blockieren – Kunden sollten den Link im Hauptbrowser ihres Telefons öffnen. Die Dateien dahinter sind GLB (für Web und Android) und USDZ (für Apple) – zwei Formate, ein Modell. <a href=\"/blog/glb-vs-usdz.html\">Wie sich die beiden Formate unterscheiden</a>.",
+    "Warum es mehr Möbel verkauft",
+    "<strong>Vertrauen ersetzt Raten.</strong> Ein Kunde, der das Sofa in seinem Zimmer bereits „gesehen“ hat, ist dem Kauf viel näher als einer, der auf ein flaches Foto starrt und es sich vorstellt. Die Frage nach der Größe – einer der häufigsten Gründe für das Zögern von Möbelkäufern – wird in Sekundenschnelle beantwortet.",
+    "<strong>Weniger Überraschungen, weniger Rücksendungen.</strong> Ein häufiger Grund für die Rücksendung von Möbeln ist, dass das Stück in der Realität anders aussah als auf dem Bildschirm: falscher Maßstab, falsche Farbe im Licht des Kunden. AR reduziert die Maßstabsüberraschung und die Farbe wird im eigenen Raum des Kunden maßstabsgetreu angezeigt – der genaue Farbton auf dem Bildschirm ist jedoch ein Näherungswert, da er von der Genauigkeit des Modells sowie der Verfolgung und Beleuchtung des Telefons abhängt.",
+    "<strong>Es macht das Stöbern zu einem Erlebnis.</strong> Eine Produktseite mit der Schaltfläche „In Ihrem Zimmer ansehen“ ist einfach ansprechender als eine Galerie mit statischen Fotos. Kunden bleiben länger auf der Seite, teilen sie und kehren darauf zurück.",
+    "Was eine Marke braucht, um zu starten",
+    "Drei Dinge:",
+    "<strong>A sauberes, genaues 3D-Modell</strong> des Produkts – nach realen Maßen gebaut, mit den richtigen Materialien.",
+    "<strong>Optimierte AR-Dateien</strong> – das Modell wurde komprimiert und in GLB und USDZ konvertiert, leicht genug, um es in Sekundenschnelle auf ein Telefon zu laden.",
+    "<strong>A-Schaltfläche auf der Produktseite</strong> – „In AR anzeigen“ oder ein QR-Code auf der Verpackung, damit Kunden ihn finden.",
+    "Bestehende Modelle können in der Regel für AR optimiert werden, statt sie von Grund auf neu zu erstellen. Bei MJ Studio umfasst die <a href=\"/services#service-optimization\"><strong>Optimierung und AR-bereite Bereitstellung</strong></a> die Aufbereitung eines vorhandenen Modells; ein <strong><a href=\"/services#service-optimization\">neues AR-bereites Modell</a></strong> wird dagegen von Anfang an für die AR-Nutzung aufgebaut.",
+    "Das Endergebnis",
+    "AR ersetzt keine guten Fotos – es beantwortet die eine Frage, die Fotos nicht beantworten können: „Wie wird das in MEINEM Zuhause aussehen?“ Für Möbelmarken ist diese Antwort der Unterschied zwischen einem Besucher und einem Käufer.",
+    "<strong>Möchten Sie AR für Ihren Katalog?</strong> MJ Studio verwandelt Ihre Produkte in AR-fähige Modelle – GLB und USDZ inklusive – aus einem Hauptmodell, das für AR optimiert ist. <a href=\"/services#service-optimization\">Siehe Optimierung und AR-Ready</a> oder <a href=\"/contact.html\">Starten Sie ein Projekt</a>."
+  ],
+  "alts": [
+    "Sofa im Wohnzimmer – AR-fähige 3D-Möbelvisualisierung",
+    "3D-Möbelvisualisierung für E-Commerce und AR"
+  ],
+  "title": "Was ist AR und wie steigert es den Möbelverkauf?",
+  "excerpt": "Wie Augmented Reality Möbelmarken hilft, mehr zu verkaufen: Kunden sehen das Sofa vor dem Kauf im eigenen Zimmer, kaufen mit mehr Vertrauen und schicken seltener etwas zurück.",
+  "label": "AR-Guide · ~2 Minuten"
+}

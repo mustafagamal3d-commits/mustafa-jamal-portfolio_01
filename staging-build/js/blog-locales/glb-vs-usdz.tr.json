@@ -1,0 +1,37 @@
+{
+  "back": "Tüm makaleler",
+  "blocks": [
+    "AR Kılavuzu · ~2 dakika",
+    "GLB ve USDZ — Fark Nedir ve Müşterinizin Neden Her İkisine de İhtiyacı Var?",
+    "\"GLB ve USDZ'ye ihtiyacımız var\" ifadesini duyduysanız ve bunun ne anlama geldiğini merak ettiyseniz, bu kısa versiyondur: Müşterilerin ürününüzü telefonlarında artırılmış gerçeklikte görüntülemesine olanak tanıyan iki dosya formatıdır. Her ikisine de ihtiyacınız var ve işte nedeni bu.",
+    "GLB: Android ve web",
+    "GLB, Android telefonlara ve web'deki 3D görüntüleyicilere yönelik formattır. Bir müşteri ürün sayfanızı bir Android telefonda açarsa veya ürününüzü tarayıcıda döndürürse, bu işi GLB yapıyor demektir. Aynı zamanda çoğu 3D araç ve platformun yerel olarak konuştuğu formattır, bu da onu standart başlangıç ​​noktası haline getirir: Apple'ın AR'si dışında hemen hemen her yerde kullanılabilen bir GLB dosyası.",
+    "USDZ: iPhone ve iPad",
+    "USDZ, Apple'ın formatıdır. Bir iPhone kullanıcısı ürün sayfanızda \"Odanızda görüntüleyin\" seçeneğine dokunduğunda, telefon USDZ dosyasını AR Hızlı Bakış'ta açar; uygulama yok, indirme yok. ABD ve İngiltere gibi önemli pazarlarda alışveriş yapanların büyük bir kısmı iPhone'lardan oluşuyor (Android dünya genelinde en büyük pazar), dolayısıyla USDZ'yi atlamak, müşterilerinizin büyük bir kısmını atlamak anlamına geliyor.",
+    "Fark, tek tabloda",
+    "",
+    "GLB",
+    "USDZ",
+    "<strong>Üzerinde çalışıyor</strong>",
+    "Android, web tarayıcıları, çoğu 3D platform",
+    "iPhone, iPad (AR Hızlı Bakış)",
+    "<strong>Şunun için en iyisi:</strong>",
+    "Ürün görüntüleyenler, Android AR",
+    "Apple AR, iOS'ta \"odanızda görüntüleyin\"",
+    "<strong>Eğer atlarsanız</strong>",
+    "Android ve web müşterileri ürünü AR'de görüntüleyemiyor",
+    "iPhone müşterileri ürünü AR'de görüntüleyemiyor",
+    "Pratik nokta",
+    "Bir marka birini veya diğerini seçmez. Her ikisini de aynı 3D modelden sunar; modeli bir kez oluşturup her yere teslim etmenin asıl amacı budur. Model bir kez modellenip dokulandırılıyor, ardından GLB ve USDZ olarak dışa aktarılıyor; her biri telefona dakikalar yerine saniyeler içinde yüklenecek şekilde optimize ediliyor. Mobilya satıyorsanız, <a href=\"/blog/what-is-ar-how-does-it-increase-furniture-sales.html\">AR'ın ürün sayfanızdaki </a> görünümünün işe yaramasını sağlayan şey budur; müşteri, satın almadan önce parçayı kendi odasında görür.",
+    "MJ Studio'da her AR-hazır teslimat her iki formatı da içerir. <a href=\"/services#service-optimization\"><strong>Mevcut bir modelin optimizasyonu</strong></a> modelin GLB ve USDZ için hazırlanmasını, <strong><a href=\"/services#service-optimization\">yeni bir AR-hazır model</a></strong> ise modelin sıfırdan oluşturulup optimize edilmesini kapsar. MJ Studio'daki <a href=\"/services#service-ecommerce\">Başlatma Paketi</a> GLB'yi içerir; USDZ, <a href=\"/services#service-ecommerce\">Tam Paket</a> ile birlikte gelir — yani her iki formata da ihtiyacınız varsa Tam Paketi sipariş edin.",
+    "Sipariş vermeden önce kontrol etmeniz gereken bir şey",
+    "Bir tedarikçi size \"AR\" teklif ediyor ve yalnızca tek bir format sunuyorsa müşterilerinizin yarısı bunu kullanamaz. Her iki dosyayı da isteyin ve test edin: Android telefonda GLB'yi ve iPhone'da USDZ'yi açın ve boyut, renk ve malzemelerin gerçek ürününüzle eşleşip eşleşmediğini kontrol edin.",
+    "<strong>Ürünlerinizin AR'de olmasını mı istiyorsunuz?</strong> MJ Studio, ürün sayfalarınız için hazır olan GLB ve USDZ'yi tek bir modelden sunar. <a href=\"/services#service-optimization\">Optimizasyon ve AR-Ready'ye bakın</a> veya <a href=\"/contact.html\">Bir proje başlatın</a>."
+  ],
+  "alts": [
+    "AR'ye hazır mobilya modeli — telefonlar için GLB ve USDZ dosyaları"
+  ],
+  "title": "GLB ve USDZ — Fark Nedir ve Müşterinizin Neden Her İkisine de İhtiyacı Var?",
+  "excerpt": "GLB ve USDZ, müşterilerinizin ihtiyaç duyduğu iki AR dosya formatıdır. Biri Android'i ve web'i, diğeri ise iPhone'u kapsıyor. İşte fark, sade bir dille.",
+  "label": "AR Kılavuzu · ~2 dakika"
+}

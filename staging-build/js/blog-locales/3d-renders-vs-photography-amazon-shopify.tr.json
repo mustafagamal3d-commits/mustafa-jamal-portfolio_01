@@ -1,0 +1,30 @@
+{
+  "back": "Tüm makaleler",
+  "blocks": [
+    "E-Ticaret Rehberi · ~2 dakika",
+    "Amazon ve Shopify için 3D Render'lar ve Ürün Fotoğrafçılığı Karşılaştırması",
+    "Amazon veya Shopify'da satış yapıyorsanız görselleriniz satış elemanınızdır. Soru bunların nasıl yapılacağıdır: fotoğraf çekimi mi, yoksa 3D renderler mi? İşte dürüst bir karşılaştırma.",
+    "Maliyet",
+    "Fotoğraf çekimi, bir stüdyo, bir fotoğrafçı, bir stilistin ürününüzü ileri geri göndermesi anlamına gelir ve her yeni renk, yeni bir örnek ve yeni bir kurulum anlamına gelir. 3D tarafında <a href=\"/services#service-ecommerce\"><strong>Lansman Paketi</strong></a> modeli, ana renk grubunuzda toplam 5 silo görüntüsünü, modelin 2 renk grubuyla teslimini ve yalnızca GLB dosyasını kapsar. <strong><a href=\"/services#service-ecommerce\">Tam Paket</a></strong> bunlara bir yaşam tarzı sahnesi, makro yakın çekimler ve USDZ ekler. Böylece 5 silo görüntüsü ve 2 renk grubu tek bir 3D modelden üretilir. Kapsamın ayrıntıları <a href=\"/services#service-ecommerce\">e-ticaret görselleştirme hizmetinde</a> ve <a href=\"/services\">Hizmetler sayfasında</a> açıklanır. Tek bir renkteki tek bir ürün için fotoğraf çekimi daha uygun olabilir; renk çeşitleri veya geniş bir katalog olduğunda 3D kazanır. Bundan sonra yeni renk yolu mu? Yeniden çekim değil, 3D modelden yeniden render.",
+    "Tutarlılık",
+    "Amazon, ürünün çerçevenin en az %85'ini doldurmasıyla ana görselin saf beyaz bir arka plana (RGB 255, 255, 255) sahip olmasını şart koşuyor ve katalogdaki tutarsız beyazlar ve ışıklandırma listelemeye zarar veriyor. 3D'de aydınlatma, açı ve saf beyaz arka plan (RGB 255) kataloğunuzun tamamında aynıdır (10 ürün veya 200). Fotoğrafçılık çekimden çekime kayar: farklı ışık, farklı gölgeler, farklı beyazlar.",
+    "Ana görselle ilgili bir uyarı: Amazon'un yazılı kuralı, ana görsel yuvası için gerçek ürünün profesyonel bir fotoğrafını ister ve illüstrasyonları ve maketleri yasaklar. 3D görselleri açıkça adlandırmıyor ve satıcılar, burada fotogerçekçi görsellerin kabul edilip edilmediği konusunda hemfikir değil. 3D görseller, ikincil görseller, A+ İçerik ve 3D Görünüm için güvenli ve standarttır; ancak ana görsel için bir görsele güvenmeden önce, Seller Central'daki kategorinizin stil kılavuzunu kontrol edin.",
+    "Varyasyonlar",
+    "İşte bu noktada 3D açıkça kazanıyor. Tek bir model size her rengi, her açıyı, her etiket dilini ve müşterilerin ürünü listeden kendi odalarına yerleştirmesine olanak tanıyan AR dosyalarını (<a href=\"/blog/glb-vs-usdz.html\">GLB ve USDZ</a>) sunar. Fotoğrafçılık size tek çekim hakkı verir; 3D size bir sistem sunar.",
+    "Hız",
+    "Bir fotoğraf çekiminin planlanması haftalar, çekimi ise günler alır. Bir 3D model oluşturulduktan sonra saatler içinde yeni görüntüler üretir. Gelecek haftaki lansman için bir infografik açısına, şeffaf bir kesmeye veya bir yaşam tarzı sahnesine mi ihtiyacınız var? Aynı modelden geliyor.",
+    "Fotoğrafçılık hala kazandığında",
+    "Bunun istisnası: Ürününüzün satış noktası, yeniden üretilmesi zor olan gerçek bir malzeme ise (el yapımı doku, doğal taş, yiyecek) fotoğrafçılık yine de daha iyi bir seçim olabilir. Bazı pazaryerleri ve müşteriler ise belirli kategorilerdeki fotoğraflara daha çok güveniyor. Doğru cevap ideolojiye değil, ürününüze bağlıdır.",
+    "Sonuç olarak",
+    "Çoğu fiziksel ürün (kozmetik, elektronik, mobilya, ambalaj) için 3D görselleştirmeler görüntü başına daha ucuzdur, son derece tutarlıdır, sonsuz değişkendir ve AR'ye hazırdır. Fotoğrafçılık, tek seferlik, doku açısından kritik çekimler için kazanır. Pek çok marka artık her ikisini de kullanıyor: katalog için 3D ve kahraman yaşam tarzı çekimi için AR, fotoğrafçılık.",
+    "<strong>Listelemeleriniz için görselleştirmeler mi istiyorsunuz?</strong> MJ Studio, tek bir modelden Amazon ve Shopify'a hazır 3D paketler oluşturur — silo görüntüleri, yaşam tarzı sahneleri ve Tam Pakette (GLB + USDZ) bulunan AR dosyaları; Lansman Paketi GLB'yi içerir. <a href=\"/services#service-ecommerce\">E-Ticaret Görselleştirmesine bakın</a> veya <a href=\"/contact.html\">bir proje başlatın</a>.",
+    "<a href=\"/services#service-ecommerce\">e-ticaret görselleştirme hizmetlerini</a> keşfedin ve <a href=\"/projects/ecommerce-white-background-renders/\">Amazon ve Shopify projemizi</a> görün."
+  ],
+  "alts": [
+    "Amazon ve Shopify listelemeleri için e-ticaret 3D ürün görselleri",
+    "Shea yağı ürünü — beyaz arka planlı 3D paket görüntüsü"
+  ],
+  "title": "Amazon ve Shopify için 3D Render'lar ve Ürün Fotoğrafçılığı Karşılaştırması",
+  "excerpt": "Amazon ve Shopify listelemeleriniz için 3D görseller veya fotoğraf çekimi mi istiyorsunuz? Maliyet, tutarlılık, çeşitlilik ve AR — yan yana karşılaştırıldı.",
+  "label": "E-Ticaret Rehberi · ~2 dakika"
+}

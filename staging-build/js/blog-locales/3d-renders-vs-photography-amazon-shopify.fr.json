@@ -1,0 +1,30 @@
+{
+  "back": "Tous les articles",
+  "blocks": [
+    "Guide du commerce électronique · ~2 minutes",
+    "Rendus 3D et photographie de produits pour Amazon et Shopify",
+    "Si vous vendez sur Amazon ou Shopify, vos images sont votre vendeur. La question est de savoir comment les réaliser : une séance photo, ou des rendus 3D ? Voici la comparaison honnête.",
+    "Périmètre et logistique",
+    "Une séance photo signifie un studio, un photographe, un styliste, l’expédition de votre produit dans les deux sens — et chaque nouvelle couleur exige un nouvel échantillon et une nouvelle installation. Chez MJ Studio, le <a href=\"/services#service-ecommerce\"><strong>pack de lancement e-commerce</strong></a> comprend le modèle, 5 rendus détourés au total dans votre coloris principal, le modèle livré en 2 coloris et le fichier GLB. Le <strong><a href=\"/services#service-ecommerce\">pack complet</a></strong> ajoute une scène lifestyle, des gros plans macro et le fichier USDZ. Les 5 images détourées, les 2 coloris et le GLB font donc partie d’un même ensemble cohérent, produit à partir du <a href=\"/services#service-ecommerce\">même modèle 3D</a>. Pour un seul produit dans une seule couleur, une séance photo peut rester simple ; la 3D prend l’avantage lorsqu’il existe des coloris ou des variantes, ou un grand catalogue. Par produit (e-commerce) et par modèle (AR/impression) désignent ici la même unité : un produit, un modèle 3D ; le produit est l’article tel qu’il est vendu, le modèle est son actif 3D. (Le détail des formules figure sur la page <a href=\"/services\">Services</a>.) Nouveau coloris ensuite ? Un nouveau rendu, pas un nouveau tournage.",
+    "Cohérence",
+    "Amazon exige que l'image principale ait un fond blanc pur (RVB 255, 255, 255) avec le produit remplissant au moins 85 % du cadre – et des blancs et un éclairage incohérents dans un catalogue nuisent à la liste. En 3D, l'éclairage, l'angle et le fond blanc pur (RVB 255) sont identiques sur l'ensemble de votre catalogue — 10 produits ou 200. La photographie dérive d'une séance à l'autre : lumière différente, ombres différentes, blancs différents.",
+    "Une mise en garde concernant l'image principale : la règle écrite d'Amazon demande une photographie professionnelle du produit réel pour l'emplacement de l'image principale, et elle interdit les illustrations et les maquettes. Il ne nomme pas explicitement les rendus 3D, et les vendeurs ne sont pas d'accord sur la question de savoir si les rendus photoréalistes y sont acceptés. Les rendus 3D sont sûrs et standard pour les images secondaires, le contenu A+ et la vue 3D, mais consultez le guide de style de votre catégorie dans Seller Central avant de vous fier à un rendu pour l'image principale.",
+    "Variantes",
+    "C’est là que la 3D l’emporte carrément. Un modèle vous offre toutes les couleurs, tous les angles, toutes les langues d'étiquette, ainsi que les fichiers AR (<a href=\"/blog/glb-vs-usdz.html\">GLB et USDZ</a>) qui permettent aux clients de placer le produit dans leur chambre à partir de la liste. La photographie vous donne une seule séance ; La 3D vous donne un système.",
+    "Vitesse",
+    "Une séance photo prend des semaines à planifier et des jours à réaliser. Un modèle 3D, une fois construit, produit de nouvelles images en quelques heures. Besoin d'un angle infographique, d'une découpe transparente ou d'une scène de style de vie pour un lancement la semaine prochaine ? Il vient du même modèle.",
+    "Quand la photographie gagne encore",
+    "L'exception : si l'argument de vente de votre produit est un matériau réel difficile à reproduire – texture faite à la main, pierre naturelle, nourriture – la photographie peut toujours être le meilleur choix. Et certains marchés et clients font simplement davantage confiance aux photos pour certaines catégories. La bonne réponse dépend de votre produit et non de votre idéologie.",
+    "L'essentiel",
+    "Pour la plupart des produits physiques (cosmétiques, appareils électroniques, meubles, emballages), les rendus 3D sont moins chers par image, parfaitement cohérents, variables à l'infini et prêts pour la réalité augmentée. La photographie gagne pour les prises de vue uniques et critiques en matière de texture. De nombreuses marques utilisent désormais les deux : la 3D pour le catalogue et la RA, la photographie pour la photo lifestyle du héros.",
+    "<strong>Vous souhaitez des rendus pour vos annonces ?</strong> MJ Studio crée des packs 3D prêts pour Amazon et Shopify à partir d'un seul modèle : images de silos, scènes de style de vie et fichiers AR inclus dans le pack complet (GLB + USDZ) ; le pack de lancement inclut GLB. <a href=\"/services#service-ecommerce\">Voir Visualisation du commerce électronique</a> ou <a href=\"/contact.html\">démarrer un projet</a>.",
+    "Explorer <a href=\"/services#service-ecommerce\">services de visualisation de commerce électronique</a> et voyez notre <a href=\"/projects/ecommerce-white-background-renders/\">Projet Amazon et Shopify</a>."
+  ],
+  "alts": [
+    "Rendus de produits 3D de commerce électronique pour les listes Amazon et Shopify",
+    "Produit à base de beurre de karité — packshot 3D sur fond blanc"
+  ],
+  "title": "Rendus 3D et photographie de produits pour Amazon et Shopify",
+  "excerpt": "Rendus 3D ou séance photo pour vos annonces Amazon et Shopify ? Périmètre, cohérence, variations et AR – comparés côte à côte.",
+  "label": "Guide du commerce électronique · ~2 minutes"
+}

@@ -1,0 +1,33 @@
+{
+  "back": "Todos los artículos",
+  "blocks": [
+    "Guía de proceso · ~2 minutos",
+    "¿Cuánto tiempo lleva un modelo 3D? (Del resumen al renderizado final)",
+    "\"¿Cuánto tiempo llevará?\" es la segunda pregunta que todo cliente hace, justo después del precio. Aquí está la respuesta corta: depende del producto y de lo que necesite al final, pero el proceso siempre consta de los mismos cinco pasos.",
+    "Paso 1: El escrito (1 día)",
+    "Necesitamos el producto en sí: fotografías desde todos los ángulos, dimensiones, colores y materiales reales, y las tomas que necesitas al final. Un buen informe es el mayor ahorro de tiempo de todo el proyecto: la mayoría de los retrasos comienzan aquí, no en el trabajo 3D.",
+    "Paso 2: Modelado (la variable más grande)",
+    "Aquí es donde pasa el tiempo. Un producto limpio y simple (una botella, un frasco, un altavoz) se modela en días. Un producto con partes móviles, curvas complejas o un interior que debe mostrarse lleva más tiempo. La precisión importa: un modelo creado en dimensiones reales se puede reutilizar para renderizados, animaciones, realidad aumentada e impresión <a href=\"/services\">3D</a>. Un modelo apresurado no puede hacerlo.",
+    "Paso 3: Materiales e iluminación (1 a 3 días)",
+    "Los materiales son los que hacen que el render parezca real: vidrio que refracta, metal cepillado que capta la luz, tela con tejido visible. Luego se construye la iluminación: luz de estudio para el comercio electrónico, luz cálida para un estilo de vida para un conjunto de habitaciones, luz espectacular para un anuncio cinematográfico. Este es también el paso en el que se aprueba el aspecto, antes de que cualquier cosa se reproduzca con la máxima calidad.",
+    "Paso 4: renderizado",
+    "El tiempo de renderizado depende de la resolución y el realismo. Las imágenes del silo de comercio electrónico se procesan rápidamente; una imagen fija de un héroe en 8K o una animación cinematográfica de 30 segundos lleva mucho más tiempo, porque cada fotograma se renderiza individualmente. La animación es siempre la entrega más larga en cualquier proyecto; es por eso que un anuncio de 15 segundos y un anuncio de 30 segundos tienen un precio <a href=\"/blog/how-much-does-3d-product-animation-cost.html\"> diferente</a>.",
+    "Paso 5: Revisiones (incluidas: 2 rondas)",
+    "Cada proyecto incluye dos rondas de revisión (una ronda de revisión significa un conjunto agrupado de cambios enviados juntos, no un solo cambio a la vez). La primera ronda suele cubrir el encuadre, la iluminación y los materiales; la segunda pule los detalles. Las rondas adicionales se acuerdan como trabajo extra según los <a href=\"/services\"><strong>servicios de MJ Studio</strong></a>, por lo que cerrar el brief anticipadamente ahorra tiempo y evita cambios de última hora.",
+    "¿Qué lo hace más rápido o más lento?",
+    "<strong>Más rápido:</strong> Fotos de referencia completas, dimensiones reales, materiales aprobados con anticipación, una persona que toma decisiones de su lado.",
+    "<strong>Más lento:</strong> faltan dimensiones, \"decidiremos el color más tarde\", se solicitaron nuevas tomas después del renderizado y comentarios de cinco personas a la vez.",
+    "Cronogramas típicos (como guía, no como promesa)",
+    "<strong>Producto único, paquete de comercio electrónico (modelo + imágenes de silo):</strong> normalmente entre 3 y 5 días hábiles después de recibir un resumen completo. El tiempo comienza cuando tenemos el informe completo: fotografías desde todos los ángulos, dimensiones, colores y materiales reales.",
+    "<strong>Mueble con juego de habitación:</strong> alrededor de una a dos semanas.",
+    "<strong>Animación cinematográfica (15-30s):</strong> de dos a tres semanas, porque la animación y el renderizado son los que llevan más tiempo.",
+    "El cronograma exacto se confirma en el presupuesto, antes de que comience el trabajo, nunca después.",
+    "<strong>¿Necesita una fecha, no una suposición?</strong> Envíe su producto y su fecha límite, y le confirmaremos un cronograma real en el presupuesto. <a href=\"/contact.html\">Iniciar un proyecto</a>."
+  ],
+  "alts": [
+    "Proceso de producción 3D: desde el renderizado breve hasta el final"
+  ],
+  "title": "¿Cuánto tiempo lleva un modelo 3D? (Del resumen al renderizado final)",
+  "excerpt": "¿Cuánto tiempo lleva un modelo 3D, paso a paso (breve, modelado, materiales, iluminación, renderizado y revisiones) y qué lo hace más rápido o más lento?",
+  "label": "Guía de proceso · ~2 minutos"
+}

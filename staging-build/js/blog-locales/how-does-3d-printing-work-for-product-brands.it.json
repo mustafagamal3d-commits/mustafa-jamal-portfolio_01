@@ -1,0 +1,43 @@
+{
+  "back": "Tutti gli articoli",
+  "blocks": [
+    "Guida alla stampa 3D · ~3 minuti",
+    "Come funziona la stampa 3D per i marchi di prodotti? (Dal modello 3D al pezzo finito)",
+    "La stampa 3D trasforma un modello 3D digitale in un oggetto fisico, strato dopo strato. Per un marchio di prodotto, è il modo più veloce per tenere in mano una versione reale di un prodotto, prima di impegnarsi in uno stampo, in un ciclo di produzione o in un ordine di produzione completo.",
+    "A cosa serve realmente la stampa 3D",
+    "La stampa dà il meglio di sé per tre cose: <strong>prototipi</strong> (un oggetto reale per controllare la forma, le dimensioni e il modo in cui le parti si adattano), <strong>parti personalizzate</strong> (pezzi unici o su ordinazione che sarebbero troppo costosi da lavorare per la produzione tradizionale) e <strong>piccoli lotti</strong> (tirature brevi dove uno stampo costerebbe molto di più del valore della tiratura).",
+    "Non è una produzione di massa. Se avete bisogno di migliaia di unità identiche al costo unitario più basso, la produzione tradizionale è ancora la risposta giusta. La stampa è per la fase precedente o per i prodotti in cui \"alcuni\" rappresentano l'intero ordine.",
+    "Cosa devi inviare",
+    "Ci sono due punti di partenza, ed entrambi vanno bene: <strong>hai già un modello 3D</strong>: invialo e controlliamo se è pronto per la stampa e correggiamo ciò che non lo è; oppure <strong>non hai ancora il modello</strong>: invia foto da tutte le angolazioni e con le dimensioni reali e costruiamo il modello da zero, nello stesso modo in cui costruiamo un modello per i rendering.",
+    "Le dimensioni reali non sono opzionali qui. Un rendering può apparire corretto a qualsiasi dimensione; una parte stampata deve adattarsi al mondo reale, quindi le misurazioni devono essere reali.",
+    "Cosa rende un modello pronto per la stampa",
+    "Un modello che viene renderizzato magnificamente non è automaticamente un modello che viene stampato. Prima che un file venga inviato alla stampante, devono essere vere quattro cose:",
+    "<strong>Impermeabile</strong> — la superficie non presenta fori o spazi vuoti. Una stampante ha bisogno di un volume chiuso e solido, non di un guscio con un'apertura.",
+    "<strong>Scala corretta</strong>: il modello è costruito a dimensioni reali, in unità reali. Una parte da 10 cm deve essere stampata a 10 cm, non a 10 mm.",
+    "<strong>Spessore della parete</strong>: le pareti sottili che sembrano belle sullo schermo possono collassare durante la stampa. Ogni parete necessita di uno spessore minimo per il materiale e la stampante.",
+    "<strong>Topologia pulita</strong>: una mesh ordinata senza facce sovrapposte o geometria vagante, in modo che il software della stampante legga il file senza errori.",
+    "Questa è la parte del lavoro che la maggior parte delle persone non vede mai ed è la parte che decide se la stampa funziona al primo tentativo.",
+    "Il processo, passo dopo passo",
+    "<strong>Il modello</strong>: costruito nuovo in base alle tue foto e dimensioni, oppure il modello esistente controllato e riparato.",
+    "<strong>Il file STL</strong>: il modello viene esportato come STL, il formato di file viene letto dalle stampanti. Questo è il file che puoi inviare a qualsiasi servizio di stampa.",
+    "<strong>La stampa</strong>: la stampante costruisce la parte strato per strato nel materiale scelto.",
+    "<strong>Finitura</strong>: materiale di supporto rimosso, superfici pulite e levigate e controllo della parte rispetto alle dimensioni reali.",
+    "Che cosa comprende il lavoro",
+    "<strong>Ottimizzazione di un modello esistente per la stampa:</strong> preparazione del file già disponibile, con controlli su spessori, parti chiuse e dimensioni (vedi i <strong><a href=\"/services\">servizi</a></strong>).",
+    "<strong>Nuovo modello pronto per la stampa, complessità standard:</strong> creazione del modello da zero, pensato per essere stampato senza interventi correttivi (vedi i <strong><a href=\"/services\">servizi</a></strong>).",
+    "<strong>Nuovo modello pronto per la stampa, complesso</strong> (parti mobili, dettagli fini o interni da mostrare): modellazione più articolata e verifiche aggiuntive sulle parti che si muovono o si incastrano (vedi i <strong><a href=\"/services\">servizi</a></strong>).",
+    "Ambito, materiali da consegnare e tempi sono confermati nel preventivo, prima dell'inizio dei lavori, mai dopo.",
+    "Quando stampare ha senso e quando no",
+    "<strong>La stampa è la scelta giusta quando</strong> hai bisogno di un prototipo da testare o da mostrare a un acquirente, la parte è personalizzata o in volume ridotto oppure hai bisogno di un campione fisico prima di ordinare uno stampo.",
+    "<strong>Non è la scelta giusta quando</strong> hai bisogno di migliaia di unità, la parte deve essere realizzata con un materiale che nessuna stampante offre oppure il costo unitario in termini di volume è più importante della velocità. In tal caso, lo stesso modello 3D aiuta ancora: è il file da cui lavora il produttore e ti fornisce i rendering per la pagina del prodotto mentre viene organizzata la produzione reale.",
+    "Cosa ottieni",
+    "I file sono tuoi: il file STL, pronto per essere stampato ovunque, più il modello 3D originale. E poiché il modello è stato costruito secondo dimensioni reali, lo stesso file può essere riutilizzato per rendering fotorealistici e per AR: il prototipo, la pagina del prodotto e la visualizzazione \"guardalo nella tua stanza\" possono provenire tutti da un unico modello.",
+    "<strong>Hai un pezzo che vuoi tenere in mano?</strong> Invia il tuo modello, foto e dimensioni e ti confermeremo se è pronto per la stampa e quanto costa, prima che inizi qualsiasi lavoro. <a href=\"/contact\">Avvia un progetto</a>."
+  ],
+  "alts": [
+    "Stampante 3D che stampa un prototipo bianco"
+  ],
+  "title": "Come funziona la stampa 3D per i marchi di prodotti? (Dal modello 3D al pezzo finito)",
+  "excerpt": "Come funziona la stampa 3D per un marchio di prodotti: cosa inviare, cosa rende un modello pronto per la stampa, quanto costa e cosa ottieni alla fine.",
+  "label": "Guida alla stampa 3D · ~3 minuti"
+}

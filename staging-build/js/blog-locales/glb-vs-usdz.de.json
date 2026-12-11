@@ -1,0 +1,37 @@
+{
+  "back": "Alle Artikel",
+  "blocks": [
+    "AR-Guide · ~2 Minuten",
+    "GLB vs. USDZ – Was ist der Unterschied und warum benötigt Ihr Kunde beides?",
+    "Wenn Sie jemals gehört haben „Wir brauchen den GLB und den USDZ“ und sich gefragt haben, was das bedeutet, ist dies die Kurzfassung: Es handelt sich um die beiden Dateiformate, mit denen Kunden Ihr Produkt in Augmented Reality auf ihren Telefonen sehen können. Sie brauchen beides – und hier ist der Grund dafür.",
+    "GLB: Android und das Web",
+    "GLB ist das Format für Android-Telefone und für 3D-Viewer im Web. Wenn ein Kunde Ihre Produktseite auf einem Android-Telefon öffnet oder Ihr Produkt im Browser dreht, übernimmt GLB die Arbeit. Es ist auch das Format, das die meisten 3D-Tools und -Plattformen nativ sprechen, was es zum Standardausgangspunkt macht: eine GLB-Datei, die fast überall außer Apples AR verwendet werden kann.",
+    "USDZ: iPhone und iPad",
+    "USDZ ist das Format von Apple. Wenn ein iPhone-Benutzer auf Ihrer Produktseite auf „In Ihrem Zimmer anzeigen“ tippt, öffnet das Telefon die USDZ-Datei in AR Quick Look – keine App, kein Download. iPhones machen einen großen Teil der Käufer in Schlüsselmärkten wie den USA und Großbritannien aus (Android ist der größte weltweit). Wenn Sie also auf USDZ verzichten, müssen Sie einen großen Teil Ihrer Kunden auslassen.",
+    "Der Unterschied in einer Tabelle",
+    "",
+    "GLB",
+    "USDZ",
+    "<strong>Funktioniert mit</strong>",
+    "Android, Webbrowser, die meisten 3D-Plattformen",
+    "iPhone, iPad (AR Quick Look)",
+    "<strong>Best für</strong>",
+    "Produktbetrachter, Android AR",
+    "Apple AR, „Ansicht in Ihrem Zimmer“ auf iOS",
+    "<strong>Wenn Sie es überspringen</strong>",
+    "Android- und Webkunden können das Produkt nicht in AR sehen",
+    "iPhone-Kunden können das Produkt nicht in AR sehen",
+    "Der praktische Punkt",
+    "Eine Marke entscheidet sich nicht für das eine oder das andere. Es liefert beides aus demselben 3D-Modell – das ist der Sinn und Zweck, das Modell einmal zu erstellen und es dann überall bereitzustellen. Das Modell wird einmal modelliert und texturiert und dann als GLB und USDZ exportiert, jeweils optimiert, sodass es in Sekunden statt in Minuten auf ein Telefon geladen wird. Wenn Sie Möbel verkaufen, funktioniert die <a href=\"/blog/what-is-ar-how-does-it-increase-furniture-sales.html\">AR-Ansicht auf Ihrer Produktseite</a> – der Kunde sieht das Stück vor dem Kauf in seinem eigenen Zimmer.",
+    "Bei MJ Studio umfasst jede AR-fähige Lieferung beide Formate. Die <a href=\"/services#service-optimization\"><strong>Optimierung eines vorhandenen Modells</strong></a> bereitet es für die AR-Nutzung auf; ein <strong><a href=\"/services#service-optimization\">neues AR-fähiges Modell</a></strong> wird von Anfang an dafür aufgebaut. Das <a href=\"/services#service-ecommerce\">Launch Pack</a> enthält GLB; USDZ wird mit dem <a href=\"/services#service-ecommerce\">Full Pack</a> geliefert. Wenn Sie also beide Formate benötigen, wählen Sie das Full Pack.",
+    "Eine Sache, die Sie vor der Bestellung überprüfen sollten",
+    "Wenn ein Lieferant Ihnen „AR“ anbietet und nur ein Format liefert, kann die Hälfte Ihrer Kunden es nicht nutzen. Fordern Sie beide Dateien an und testen Sie sie: Öffnen Sie den GLB auf einem Android-Telefon und den USDZ auf einem iPhone und prüfen Sie, ob Größe, Farbe und Materialien mit Ihrem echten Produkt übereinstimmen.",
+    "<strong>Möchten Sie Ihre Produkte in AR?</strong> MJ Studio liefert GLB und USDZ aus einem einzigen Modell – bereit für Ihre Produktseiten. <a href=\"/services#service-optimization\">Siehe Optimierung und AR-Ready</a> oder <a href=\"/contact.html\">Starten Sie ein Projekt</a>."
+  ],
+  "alts": [
+    "AR-fähiges Möbelmodell – GLB- und USDZ-Dateien für Telefone"
+  ],
+  "title": "GLB vs. USDZ – Was ist der Unterschied und warum benötigt Ihr Kunde beides?",
+  "excerpt": "GLB und USDZ sind die beiden AR-Dateiformate, die Ihre Kunden benötigen. Einer deckt Android und das Web ab, der andere deckt das iPhone ab. Hier ist der Unterschied, im Klartext.",
+  "label": "AR-Guide · ~2 Minuten"
+}

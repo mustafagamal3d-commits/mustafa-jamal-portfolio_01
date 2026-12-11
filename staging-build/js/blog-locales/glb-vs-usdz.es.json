@@ -1,0 +1,37 @@
+{
+  "back": "Todos los artículos",
+  "blocks": [
+    "Guía AR · ~2 minutos",
+    "GLB frente a USDZ: ¿cuál es la diferencia y por qué su cliente necesita ambos?",
+    "Si alguna vez escuchó \"necesitamos GLB y USDZ\" y se preguntó qué significa eso, esta es la versión corta: son los dos formatos de archivo que permiten a los clientes ver su producto en realidad aumentada en sus teléfonos. Necesitas ambos, y he aquí por qué.",
+    "GLB: Android y la web",
+    "GLB es el formato para teléfonos Android y para visores 3D en la web. Si un cliente abre la página de su producto en un teléfono Android o rota su producto en el navegador, GLB está haciendo el trabajo. También es el formato que la mayoría de las herramientas y plataformas 3D hablan de forma nativa, lo que lo convierte en el punto de partida estándar: un archivo GLB, utilizable en casi todas partes excepto en AR de Apple.",
+    "USDZ: iPhone y iPad",
+    "USDZ es el formato de Apple. Cuando un usuario de iPhone toca \"Ver en su habitación\" en la página de su producto, el teléfono abre el archivo USDZ en AR Quick Look: sin aplicación, sin descarga. Los iPhone representan una gran parte de los compradores en mercados clave como EE. UU. y el Reino Unido (Android es el más grande a nivel mundial), por lo que saltarse el USDZ significa saltarse una gran parte de sus clientes.",
+    "La diferencia, en una sola mesa.",
+    "",
+    "GLB",
+    "USDZ",
+    "<strong>Funciona en</strong>",
+    "Android, navegadores web, la mayoría de las plataformas 3D",
+    "iPhone, iPad (vista rápida AR)",
+    "<strong>Mejor para</strong>",
+    "Visores de productos, Android AR",
+    "Apple AR, \"ver en tu habitación\" en iOS",
+    "<strong>Si te lo saltas</strong>",
+    "Los clientes de Android y web no pueden ver el producto en AR",
+    "Los clientes de iPhone no pueden ver el producto en AR",
+    "El punto práctico",
+    "Una marca no elige uno u otro. Ofrece ambas cosas, desde el mismo modelo 3D; ese es el objetivo de construir el modelo una vez y distribuirlo en todas partes. El modelo se modela y texturiza una vez, luego se exporta como GLB y USDZ, cada uno optimizado para que se cargue en un teléfono en segundos en lugar de minutos. Si vende muebles, eso es lo que hace que la vista <a href=\"/blog/what-is-ar-how-does-it-increase-furniture-sales.html\">AR en la página de su producto </a> funcione: el cliente ve la pieza en su propia habitación antes de comprarla.",
+    "En MJ Studio, cada entrega preparada para AR incluye ambos formatos. La <a href=\"/services#service-optimization\"><strong>optimización de un modelo existente</strong></a> aprovecha el modelo que ya tenga, y un <strong><a href=\"/services#service-optimization\">modelo nuevo listo para AR</a></strong> se construye desde cero cuando hace falta. El <a href=\"/services#service-ecommerce\">paquete de lanzamiento</a> incluye GLB; USDZ viene con el <a href=\"/services#service-ecommerce\">paquete completo</a>, por lo que si necesita ambos formatos, solicite el paquete completo.",
+    "Una cosa que debes comprobar antes de realizar el pedido.",
+    "Si un proveedor le ofrece \"AR\" y sólo entrega un formato, la mitad de sus clientes no podrán utilizarlo. Solicita ambos archivos y pruébalos: abre el GLB en un teléfono Android y el USDZ en un iPhone, y comprueba que el tamaño, color y materiales coinciden con tu producto real.",
+    "<strong>¿Quiere sus productos en AR?</strong> MJ Studio ofrece GLB y USDZ desde un solo modelo, listo para las páginas de sus productos. <a href=\"/services#service-optimization\">Ver Optimización y AR-Ready</a> o <a href=\"/contact.html\">iniciar un proyecto</a>."
+  ],
+  "alts": [
+    "Modelo de muebles preparado para AR: archivos GLB y USDZ para teléfonos"
+  ],
+  "title": "GLB frente a USDZ: ¿cuál es la diferencia y por qué su cliente necesita ambos?",
+  "excerpt": "GLB y USDZ son los dos formatos de archivos AR que sus clientes necesitan. Uno cubre Android y la web, el otro cubre iPhone. Aquí está la diferencia, en lenguaje sencillo.",
+  "label": "Guía AR · ~2 minutos"
+}

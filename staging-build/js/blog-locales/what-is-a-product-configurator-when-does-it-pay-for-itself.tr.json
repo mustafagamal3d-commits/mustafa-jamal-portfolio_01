@@ -1,0 +1,32 @@
+{
+  "back": "Tüm makaleler",
+  "blocks": [
+    "Ürün Yapılandırıcı Kılavuzu · ~2 dakika",
+    "Ürün Konfigüratörü Nedir ve Ne Zaman Kendi Parasını Öder?",
+    "Ürün yapılandırıcısı, ürün sayfanıza yerleştirilmiş canlı bir 3D modeldir. Müşteri bunu döndürür, rengini değiştirir, malzemeyi değiştirir, parça ekler veya çıkarır ve ilerledikçe fiyat güncellemesini görür (fiyatlandırma mantığı yapının bir parçası olduğunda). Bu bir video değil. Tarayıcıda gerçek zamanlı olarak yapılandırılabilen gerçek üründür.",
+    "<strong>Canlı deneyin:</strong> Hizmetler sayfasındaki Ürün Yapılandırıcı hizmeti canlı demoyu gösterir; kanepenin rengini ve malzemesini doğrudan tarayıcıdan kendiniz değiştirin. Canlı bir 3D model, video değil. <a href=\"/services#service-configurator\">Canlı yapılandırıcı demosunu deneyin</a>.",
+    "Müşteri ne alır?",
+    "<strong>Control.</strong> Müşteri, 40 çeşitten oluşan 40 fotoğraf arasında gezinmek yerine kendi versiyonunu oluşturuyor: yeşil kadife kanepe, siyah kadranlı saat, daha büyük motorlu makine. İnsanlar yaratılmasına katkıda bulundukları şeye değer veriyor ve onu satın alma olasılıkları daha yüksek.",
+    "<strong>ASize e-posta göndermeden yanıt verir.</strong> \"Ceviz renginde mi geliyor?\" \"Mat yüzey neye benziyor?\" Yapılandırıcı, satış temsilcisi olmadan gece saat 2'de anında yanıt verir.",
+    "Marka ne alıyor",
+    "<strong>Daha az tekrarlayan soru.</strong> Yapılandırıcının yanıtladığı her farklı soru, asla gelmeyen bir destek e-postasıdır ve \"düşünmek\" için sayfadan asla ayrılmayan bir müşteridir.",
+    "<strong>Cleaner alıntıları.</strong> B2B ve yüksek fiyatlı ürünler için, yapılandırıcı tam olarak yapılandırılmış bir spesifikasyon üretebilir; böylece satış ekibiniz bir tahmin değil, gerçek yapıyı alıntılar.",
+    "<strong>Bir model, her kanal.</strong> Aynı 3D model, yapılandırıcıya, ürün fotoğraflarına, <a href=\"/blog/what-is-ar-how-does-it-increase-furniture-sales.html\">AR görünümü</a>'ye ve animasyona güç sağlar. Bir ana modeli bir kez oluşturursunuz, ardından her kullanım için optimize edilmiş bir sürüm oluşturursunuz: fotoğraflar için işleme modeli, yapılandırıcı için gerçek zamanlı model ve ürün sayfası için AR dosyaları. AR ve yapılandırıcı kullanımı için optimizasyon ayrı bir adımdır ve model çalışmasının kendiliğinden parçası değildir.",
+    "Ne zaman kendi masrafını çıkarır?",
+    "Bunlardan en az birinin doğru olması durumunda yapılandırıcı anlamlı olur:",
+    "<strong>Ürününüzün gerçek çeşitleri vardır</strong> — renkler, malzemeler, boyutlar veya eklentiler. Yalnızca bir sürüm varsa, birine ihtiyacınız yoktur.",
+    "<strong>Ürününüz pahalıdır</strong> — mobilyalar, makineler, saatler, mutfaklar. Bilet ne kadar yüksek olursa, kendine güvenen, kendi kendine hizmet eden bir müşterinin değeri de o kadar artar.",
+    "<strong>Satış ekibiniz yapılandırma soruları üzerinde saatler harcıyor</strong> — yapılandırıcı bu işi üstlerinden alıyor.",
+    "<strong>İnternet üzerinden satış yapıyorsunuz ve iadeleriniz modele bağlı </strong> — yanlış renk, yanlış yüzey. Bunu kendisi yapılandıran bir müşteri, nadiren sipariş ettiği şey olmadığından şikayet eder.",
+    "Bunlardan hiçbiri geçerli değilse, iyi bir 3D görüntü seti, daha az parayla size daha iyi hizmet verecektir.",
+    "Kapsam neleri içerir?",
+    "MJ Studio'da, tek bir yapılandırılabilir ürün için <a href=\"/services#service-configurator\"><strong>ürün yapılandırıcısı</strong></a> canlı 3D görüntüleyiciyi, renk ve malzeme geçişini ve yapılandırılmış spesifikasyonu kapsar. <a href=\"/services#service-configurator\">Yapılandırıcının kendisi</a> bu kapsamla tanımlanır. 3D model henüz mevcut değilse önce oluşturulur (model kapsamı <a href=\"/services\">Servisler sayfasında</a> açıklanır). <strong><a href=\"/services#service-configurator\">Çok parçalı yapılandırıcılar</a></strong> değişen parçaları ve seçenekleri, birbirine bağlı birçok seçeneğe sahip <strong><a href=\"/services#service-configurator\">karmaşık sistemler</a></strong> ise ek kuralları ve entegrasyonu kapsar. Kapsam; kaç parçanın değiştiğine, ne kadar malzeme olduğuna, fiyatlandırma ve teklif verme mantığının dahil olup olmadığına bağlıdır.",
+    "<strong>Ürününüzün buna ihtiyacı olup olmadığından emin değil misiniz?</strong> Ürünü ve çeşitlerini gönderin; size dürüstçe bir yapılandırıcının kendi masrafını mı çıkaracağını yoksa renderlerin mi ödeyeceğini söyleyeceğiz. <a href=\"/services#service-configurator\">Ürün Yapılandırıcıya bakın</a> veya <a href=\"/contact.html\">Bir proje başlatın</a>."
+  ],
+  "alts": [
+    "Etkileşimli 3D ürün yapılandırıcı — renkleri ve malzemeleri canlı olarak değiştirin"
+  ],
+  "title": "Ürün Konfigüratörü Nedir ve Ne Zaman Kendi Parasını Öder?",
+  "excerpt": "3D ürün yapılandırıcı, müşterilerin web sitenizde kendi ürünlerini (renkler, malzemeler, parçalar) tasarlamasına olanak tanır. İşte maliyeti ve ne zaman buna değeceği.",
+  "label": "Ürün Yapılandırıcı Kılavuzu · ~2 dakika"
+}

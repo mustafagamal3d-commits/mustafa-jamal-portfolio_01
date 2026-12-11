@@ -1,0 +1,30 @@
+{
+  "back": "Tous les articles",
+  "blocks": [
+    "Guide AR · ~2 minutes",
+    "Qu'est-ce que la RA et comment augmente-t-elle les ventes de meubles ?",
+    "La principale raison pour laquelle les gens n’achètent pas de meubles en ligne est simple : ils ne peuvent pas dire s’ils leur conviennent. Le canapé va-t-il engloutir la pièce ? La couleur va-t-elle entrer en conflit avec le sol ? La réalité augmentée (AR) répond à cette question avant que le client ne paie – et c'est pourquoi les marques de meubles l'adoptent rapidement.",
+    "Qu’est-ce que la réalité augmentée ?",
+    "La RA permet à un client de pointer son téléphone vers son salon et de voir un modèle 3D à l'échelle de votre canapé, de votre table ou de votre lit, dans la bonne taille, la bonne couleur, le bon tissu. Aucune application à installer sur les téléphones pris en charge : sur iPhone, elle s'ouvre à partir de la page produit, sur Android, elle a besoin d'un appareil prenant en charge ARCore. Notez que les navigateurs intégrés à l'application (Instagram, Facebook) bloquent parfois l'ouverture de la réalité augmentée : les clients doivent ouvrir le lien dans le navigateur principal de leur téléphone. Les fichiers derrière sont GLB (pour le Web et Android) et USDZ (pour Apple) – deux formats, un modèle. <a href=\"/blog/glb-vs-usdz.html\">Comment les deux formats diffèrent</a>.",
+    "Pourquoi il vend plus de meubles",
+    "<strong>La confiance remplace la supposition.</strong> Un client qui a déjà « vu » le canapé dans sa chambre est bien plus près d'acheter qu'un client qui regarde une photo plate et imagine. La question de la taille – l’une des raisons les plus courantes pour lesquelles les acheteurs de meubles hésitent – ​​trouve une réponse en quelques secondes.",
+    "<strong>Moins de surprises, moins de retours.</strong> Une raison courante pour laquelle les retours de meubles se produisent est que la pièce avait un aspect différent dans la vie réelle qu'à l'écran : mauvaise échelle, mauvaise couleur selon la lumière du client. La RA réduit la surprise d'échelle et la couleur est affichée à l'échelle réelle dans la chambre du client - bien que la teinte exacte à l'écran soit approximative, car elle dépend de la précision du modèle ainsi que du suivi et de l'éclairage du téléphone.",
+    "<strong>Il transforme la navigation en une expérience.</strong> Une page produit avec un bouton « Afficher dans votre chambre » est tout simplement plus attrayante qu'une galerie de photos statiques. Les clients passent plus de temps sur la page, la partagent et y reviennent.",
+    "Ce dont une marque a besoin pour démarrer",
+    "Trois choses :",
+    "<strong>A modèle 3D propre et précis</strong> du produit — construit aux dimensions réelles, avec les bons matériaux.",
+    "<strong>Fichiers AR optimisés</strong> — le modèle compressé et converti en GLB et USDZ, suffisamment léger pour être chargé sur un téléphone en quelques secondes.",
+    "Bouton <strong>A sur la page produit</strong> — « Afficher en AR » ou un code QR sur l'emballage pour que les clients le trouvent.",
+    "Les modèles existants peuvent généralement être optimisés pour la RA plutôt que reconstruits à partir de zéro. Chez MJ Studio, l’<a href=\"/services#service-optimization\"><strong>optimisation et la livraison prête pour l’AR</strong></a> portent sur un modèle existant, tandis qu’un <strong><a href=\"/services#service-optimization\">nouveau modèle prêt pour l’AR</a></strong> est construit dès le départ à l’échelle et avec la géométrie adaptées.",
+    "L'essentiel",
+    "La RA ne remplace pas les bonnes photos – elle répond à la seule question que les photos ne peuvent pas : « à quoi cela ressemblera-t-il dans MA maison ? » Pour les marques de meubles, cette réponse fait la différence entre un visiteur et un acheteur.",
+    "<strong>Vous voulez AR pour votre catalogue ?</strong> MJ Studio transforme vos produits en modèles prêts pour l'AR (GLB et USDZ inclus) à partir d'un modèle principal, optimisé pour l'AR. <a href=\"/services#service-optimization\">Voir Optimisation et AR-Ready</a> ou <a href=\"/contact.html\">démarrer un projet</a>."
+  ],
+  "alts": [
+    "Canapé dans un salon – Visualisation de meubles 3D compatible AR",
+    "Visualisation de meubles 3D pour le commerce électronique et la RA"
+  ],
+  "title": "Qu'est-ce que la RA et comment augmente-t-elle les ventes de meubles ?",
+  "excerpt": "Comment la réalité augmentée aide les marques de meubles à vendre davantage : les clients voient le canapé dans leur propre chambre avant de l'acheter, avec moins de retours et plus de confiance.",
+  "label": "Guide AR · ~2 minutes"
+}

@@ -1,0 +1,6 @@
+# Robots.txt for MJ Studio
+User-agent: *
+Allow: /
+
+# Sitemap link
+Sitemap: https://mj-studio.mustafagamal-3d.workers.dev/sitemap.xml

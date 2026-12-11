@@ -1,0 +1,43 @@
+{
+  "back": "Tous les articles",
+  "blocks": [
+    "Guide d'impression 3D · ~3 minutes",
+    "Comment fonctionne l’impression 3D pour les marques de produits ? (Du modèle 3D à la pièce finie)",
+    "L'impression 3D transforme un modèle numérique 3D en un objet physique, couche par couche. Pour une marque de produit, c'est le moyen le plus rapide de tenir une version réelle d'un produit entre vos mains, avant de s'engager dans un moule, une série de production ou une commande de fabrication complète.",
+    "À quoi sert réellement l’impression 3D",
+    "L'impression est à son meilleur pour trois choses : <strong>prototypes</strong> (un objet réel pour vérifier la forme, la taille et l'ajustement des pièces), <strong>pièces personnalisées</strong> (pièces uniques ou sur commande qui seraient trop coûteuses à outiller pour une production traditionnelle) et <strong>petits lots</strong> (une courte série où un moule coûterait bien plus que ce que vaut la course).",
+    "Ce n’est pas une production de masse. Si vous avez besoin de milliers d’unités identiques au coût unitaire le plus bas, la fabrication traditionnelle reste la bonne réponse. L'impression est destinée à l'étape précédente - ou aux produits pour lesquels \"quelques-uns\" représentent la totalité de la commande.",
+    "Ce que vous devez envoyer",
+    "Il y a deux points de départ, et les deux conviennent : <strong>vous avez déjà un modèle 3D</strong> — envoyez-le, et nous vérifions s'il est prêt à imprimer et corrigeons ce qui ne l'est pas ; ou <strong>vous n'avez pas encore de modèle</strong> — envoyez des photos sous tous les angles et dans les dimensions réelles, et nous construisons le modèle à partir de zéro, de la même manière que nous construisons un modèle pour les rendus.",
+    "Les dimensions réelles ne sont pas facultatives ici. Un rendu peut être correct quelle que soit sa taille ; une pièce imprimée doit s'adapter au monde réel, les mesures doivent donc être réelles.",
+    "Qu'est-ce qui rend un modèle prêt à imprimer",
+    "Un modèle dont le rendu est magnifique n’est pas automatiquement un modèle qui s’imprime. Avant qu’un fichier soit envoyé à l’imprimante, quatre choses doivent être vraies :",
+    "<strong>Watertight</strong> — la surface ne présente ni trous ni espaces. Une imprimante a besoin d’un volume fermé et solide, pas d’une coque avec une ouverture.",
+    "<strong>Échelle correcte</strong> — le modèle est construit en taille réelle, en unités réelles. Une pièce de 10 cm doit s'imprimer à 10 cm et non à 10 mm.",
+    "<strong>Épaisseur de paroi</strong> — des parois minces qui semblent belles à l'écran peuvent s'effondrer à l'impression. Chaque mur nécessite une épaisseur minimale pour le matériau et l'imprimante.",
+    "<strong>Topologie propre</strong> : un maillage soigné sans faces superposées ni géométrie parasite, de sorte que le logiciel de l'imprimante lit le fichier sans erreur.",
+    "C'est la partie du travail que la plupart des gens ne voient jamais, et c'est la partie qui décide si l'impression fonctionne du premier coup.",
+    "Le processus, étape par étape",
+    "<strong>Le modèle</strong> — construit neuf à partir de vos photos et dimensions, ou votre modèle existant vérifié et réparé.",
+    "<strong>Le fichier STL</strong> — le modèle est exporté au format STL, le format de fichier est lu par les imprimantes. C'est le fichier que vous pouvez envoyer à n'importe quel service d'impression.",
+    "<strong>L'impression</strong> — l'imprimante construit la pièce couche par couche dans le matériau de votre choix.",
+    "<strong>Finishing</strong> — matériau de support retiré, surfaces nettoyées et lissées et vérification de la pièce par rapport aux dimensions réelles.",
+    "Périmètre selon le modèle",
+    "<strong>Optimisation d’un modèle existant pour l’impression :</strong> préparation du fichier, contrôle de l’échelle et des épaisseurs, puis livraison du modèle <a href=\"/services\">prêt à imprimer</a>.",
+    "<strong>Nouveau modèle prêt à imprimer, complexité standard :</strong> modélisation du produit et préparation du fichier <a href=\"/services\">pour l’impression</a>.",
+    "<strong>Nouveau modèle prêt à imprimer, complexe</strong> (pièces mobiles, détails fins ou intérieur qui doit être montré) : modélisation détaillée et préparation <a href=\"/services\">adaptée à ces contraintes</a>.",
+    "Le périmètre exact est confirmé avant le début des travaux, jamais après.",
+    "Quand imprimer a du sens – et quand ce n’est pas le cas",
+    "<strong>L'impression est la bonne solution lorsque</strong> vous avez besoin d'un prototype à tester ou à montrer à un acheteur, que la pièce est personnalisée ou à faible volume, ou que vous avez besoin d'un échantillon physique avant de commander un moule.",
+    "<strong>Ce n'est pas la bonne décision lorsque</strong> vous avez besoin de milliers d'unités, la pièce doit être fabriquée dans un matériau qu'aucune imprimante ne propose, ou le coût unitaire en volume compte plus que la vitesse. Dans ce cas, le même modèle 3D est toujours utile : il s'agit du fichier à partir duquel le fabricant travaille et il vous donne les rendus de la page produit pendant que la production réelle est organisée.",
+    "Ce que vous obtenez",
+    "Les fichiers sont à vous : le fichier STL, prêt à imprimer partout, ainsi que le modèle 3D source. Et comme le modèle a été construit aux dimensions réelles, le même fichier peut être réutilisé pour des rendus photoréalistes et pour la RA : le prototype, la page produit et la vue « à voir dans votre chambre » peuvent tous provenir d'un seul modèle.",
+    "<strong>HVous souhaitez tenir une pièce en main ?</strong> Envoyez votre modèle, ou vos photos et dimensions, et nous vous confirmerons s'il est prêt à imprimer et combien cela coûte — avant le début des travaux. <a href=\"/contact\">Démarrer un projet</a>."
+  ],
+  "alts": [
+    "Imprimante 3D imprimant un prototype blanc"
+  ],
+  "title": "Comment fonctionne l’impression 3D pour les marques de produits ? (Du modèle 3D à la pièce finie)",
+  "excerpt": "Comment fonctionne l’impression 3D pour une marque de produit : quoi envoyer, ce qui rend un modèle prêt à être imprimé, ce qu’il faut prévoir et ce que vous obtenez à la fin.",
+  "label": "Guide d'impression 3D · ~3 minutes"
+}

@@ -1,0 +1,31 @@
+{
+  "back": "Tüm makaleler",
+  "blocks": [
+    "Fiyatlandırma Rehberi · ~2 dakika",
+    "3D Ürün Animasyonunun Maliyeti Ne Kadardır?",
+    "\"3D animasyonun maliyeti ne kadar?\" hemen hemen her markanın sorduğu ilk sorudur ve kısa cevabı şudur: dört şeye bağlıdır. İşte tam olarak ne oldukları ve MJ Studio'da maliyeti.",
+    "1. Uzunluk",
+    "Uzunluk en büyük maliyet etkenidir. <a href=\"/services#service-animation\"><strong>15 saniyelik sinematik reklam</strong></a> ile <strong><a href=\"/services#service-animation\">30 saniyelik sinematik reklam</a></strong> kapsam bakımından farklıdır; her ikisi de modelleme, aydınlatma, animasyon, görüntü oluşturma ve ses tasarımını kapsar. Dikey 9:16 sosyal medya düzenlemeleri de dahil edilmiştir; aynı animasyon, Reels ve Shorts için yeniden çerçevelenmiştir.",
+    "2. Ürünün karmaşıklığı",
+    "Parfüm şişesi ile kahve makinesi aynı iş değildir. Hareketli parçalara, patlatılmış görünümlere veya dahili mekaniklere sahip sert yüzeyli ürünlerin modellenmesi ve canlandırılması, temiz bir kahraman dönüşünden daha uzun sürer. Ürününüz kamera karşısında açılır, patlar, dökülür veya dönüşürse bunu özette belirtin; bu, her şeyden çok alıntıyı değiştirir.",
+    "3. Gerçekçilik düzeyi",
+    "Fotogerçekçilik stilize bir görünümden daha pahalıdır. Cam, sıvı, kumaş ve kostikler fiziksel malzemelere ve daha uzun render sürelerine ihtiyaç duyar. Temiz stüdyo tarzı bir animasyon daha hızlıdır; atmosfer, parçacıklar ve su içeren sinematik bir reklam daha yavaştır ve daha pahalıdır. Her ikisi de bir ürün satabilir. Soru kitlenizin hangisine ihtiyacı olduğudur.",
+    "4. Revizyonlar",
+    "MJ Studio'daki her proje iki revizyon turu içerir (bir revizyon turu, bir grup değişikliğin birlikte gönderilmesi anlamına gelir; aynı anda tek bir değişiklik değil). <a href=\"/services\">Ek revizyon turları</a> ayrıca planlanır. Maliyeti düşük tutmanın en ucuz yolu net bir özettir: referans videoları, ihtiyacınız olan tam çekimler ve ekranda görünmesi gereken metin; animasyon başlamadan önce, sonra değil. Kapsamı net tutan aynı özet aynı zamanda zaman çizelgesini de kısa tutuyor — <a href=\"/blog/how-long-does-a-3d-model-take.html\">3D modelin ne kadar sürdüğünü görün</a>.",
+    "Ne elde edeceksin",
+    "Ses tasarımıyla 15'li veya 30'lu yılların sinematik reklamı",
+    "Sosyal medya düzenlemeleri (16:9 yatay ve 9:16 dikey)",
+    "Aynı model, fotoğraflar, AR ve e-ticaret için yeniden kullanıldı; her kullanım için ayrı ayrı optimize edilen tek bir ana model. Oluşturma modeli, gerçek zamanlı model ve AR dosyaları aynı yapının optimize edilmiş ayrı versiyonlarıdır ve bu optimizasyon ayrı bir adımdır, model çalışmasının kendiliğinden parçası değildir; dolayısıyla animasyon hiçbir zaman tek seferlik bir harcama değildir",
+    "Maliyet nasıl düşük tutulur?",
+    "Sıfatları değil, referansları gönderin. \"Bu videoyu beğenin, ancak şişemizin\" vuruşlarıyla \"premium hale getirin.\"",
+    "Animasyon yapmadan önce komut dosyasını ve ekrandaki metni kilitleyin.",
+    "Her birini sıfırdan oluşturmak yerine animasyon, durağan görüntüler ve AR gibi her şey için tek bir model kullanın. <a href=\"/services#service-bundle\">One Modelimiz, Her Yerde paketimiz</a> tam da bunun için tasarlandı.",
+    "<strong>Projeniz için net bir kapsam mı istiyorsunuz?</strong> Ürününüzü ve referans videosunu gönderin, teslim edilecekleri birlikte netleştirelim. <a href=\"/contact.html\">Bir proje başlatın</a>."
+  ],
+  "alts": [
+    "Bir parfüm şişesinin sinematik 3 boyutlu görüntüsü"
+  ],
+  "title": "3D Ürün Animasyonunun Maliyeti Ne Kadardır?",
+  "excerpt": "Sinematik bir 3D ürün animasyonunun maliyeti nedir, fiyatı neyin yükseltip düşürdüğü ve fazla ödeme yapmamak için nasıl özetleneceği.",
+  "label": "Fiyatlandırma Rehberi · ~2 dakika"
+}

@@ -1,0 +1,43 @@
+{
+  "back": "Todos los artículos",
+  "blocks": [
+    "Guía de impresión 3D · ~3 minutos",
+    "¿Cómo funciona la impresión 3D para las marcas de productos? (Del modelo 3D a la pieza terminada)",
+    "La impresión 3D convierte un modelo 3D digital en un objeto físico, capa por capa. Para una marca de producto, es la forma más rápida de tener en la mano una versión real de un producto, antes de comprometerse con un molde, una serie de producción o una orden de fabricación completa.",
+    "¿Para qué sirve realmente la impresión 3D?",
+    "La impresión es mejor para tres cosas:<strong>, prototipos, </strong> (un objeto real para verificar la forma, el tamaño y cómo encajan las piezas),<strong>, piezas personalizadas, </strong> (piezas únicas o hechas a pedido cuyas herramientas serían demasiado costosas para la producción tradicional) y<strong>, lotes pequeños, </strong> (una tirada corta donde se necesita un molde). costaría mucho más de lo que vale la carrera).",
+    "No es producción en masa. Si necesita miles de unidades idénticas al menor costo unitario, la fabricación tradicional sigue siendo la respuesta correcta. La impresión es para la etapa anterior, o para los productos en los que \"unos pocos\" representan el pedido completo.",
+    "lo que necesitas enviar",
+    "Hay dos puntos de partida, y ambos están bien: <strong>ya tienes un modelo 3D</strong>: envíalo y comprobamos si está listo para imprimir y arreglamos lo que no; o <strong>aún no tienes modelo</strong>: envía fotos desde todos los ángulos y dimensiones reales, y construiremos el modelo desde cero, de la misma manera que construimos un modelo para renderizados.",
+    "Las dimensiones reales no son opcionales aquí. Un render puede verse bien en cualquier tamaño; una pieza impresa tiene que encajar en el mundo real, por lo que las medidas deben ser reales.",
+    "¿Qué hace que un modelo esté listo para imprimir?",
+    "Un modelo que se reproduce maravillosamente no es automáticamente un modelo que se imprime. Antes de que un archivo vaya a la impresora, deben cumplirse cuatro cosas:",
+    "<strong>Estanco</strong>: la superficie no tiene agujeros ni huecos. Una impresora necesita un volumen sólido y cerrado, no una carcasa con una abertura.",
+    "<strong>Escala correcta</strong>: el modelo está construido a tamaño real, en unidades reales. Una pieza de 10 cm debe imprimirse a 10 cm, no a 10 mm.",
+    "<strong>Grosor de la pared</strong>: las paredes delgadas que se ven bien en la pantalla pueden colapsar al imprimir. Cada pared necesita un espesor mínimo para el material y la impresora.",
+    "<strong>Topología limpia</strong>: una malla ordenada sin caras superpuestas ni geometría dispersa, por lo que el software de la impresora lee el archivo sin errores.",
+    "Esta es la parte del trabajo que la mayoría de la gente nunca ve y es la que decide si la impresión funciona en el primer intento.",
+    "El proceso, paso a paso",
+    "<strong>El modelo</strong>: construido nuevo a partir de sus fotos y dimensiones, o su modelo existente revisado y reparado.",
+    "<strong>El archivo STL</strong>: el modelo se exporta como STL, el formato de archivo lo leen las impresoras. Este es el archivo que puede enviar a cualquier servicio de impresión.",
+    "<strong>La impresión</strong>: la impresora construye la pieza capa por capa en el material elegido.",
+    "<strong>Acabado</strong>: se retira el material de soporte, se limpian y alisan las superficies y se compara la pieza con las dimensiones reales.",
+    "Qué incluye cada opción",
+    "<strong>Optimizar un modelo existente para imprimir:</strong> adaptar su archivo actual a la impresión, con la geometría y el grosor comprobados. <a href=\"/services\">Ver servicios</a>.",
+    "<strong>Modelo nuevo listo para imprimir, complejidad estándar:</strong> construcción del modelo desde sus referencias, preparado para imprimir. <a href=\"/services\">Ver servicios</a>.",
+    "<strong>Modelo nuevo listo para imprimir, complejo</strong> (partes móviles, detalles finos o un interior que debe mostrarse): modelado detallado y preparación de cada parte para la impresión. <a href=\"/services\">Ver servicios</a>.",
+    "El alcance exacto se confirma en el presupuesto antes de comenzar el trabajo, nunca después.",
+    "Cuando imprimir tiene sentido y cuando no",
+    "<strong>Imprimir es la decisión correcta cuando </strong> necesita un prototipo para probarlo o mostrárselo a un comprador, la pieza es personalizada o de bajo volumen, o necesita una muestra física antes de pedir un molde.",
+    "<strong>No es la decisión correcta cuando </strong> necesita miles de unidades, la pieza debe fabricarse en un material que ninguna imprenta ofrece o el costo unitario en volumen importa más que la velocidad. En ese caso, el mismo modelo 3D sigue siendo útil: es el archivo con el que trabaja el fabricante y le proporciona las representaciones de la página del producto mientras se organiza la producción real.",
+    "lo que obtienes",
+    "Los archivos son suyos: el archivo STL, listo para imprimir en cualquier lugar, además del modelo 3D de origen. Y debido a que el modelo se construyó en dimensiones reales, el mismo archivo se puede reutilizar para renderizaciones fotorrealistas y para AR: el prototipo, la página del producto y la vista \"véalo en su habitación\" pueden provenir de un solo modelo.",
+    "<strong>¿Tiene alguna pieza que quiera tener en la mano?</strong> Envíe su modelo, o sus fotografías y dimensiones, y le confirmaremos si está listo para imprimir y qué alcance necesita, antes de comenzar cualquier trabajo. <a href=\"/contact\">Iniciar un proyecto</a>."
+  ],
+  "alts": [
+    "Impresora 3D que imprime un prototipo blanco"
+  ],
+  "title": "¿Cómo funciona la impresión 3D para las marcas de productos? (Del modelo 3D a la pieza terminada)",
+  "excerpt": "¿Cómo funciona la impresión 3D para una marca de producto? Qué enviar, qué hace que un modelo esté listo para imprimir, qué incluye cada opción y qué se obtiene al final.",
+  "label": "Guía de impresión 3D · ~3 minutos"
+}

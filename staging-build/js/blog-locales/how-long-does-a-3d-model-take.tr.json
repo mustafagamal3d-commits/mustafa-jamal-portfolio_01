@@ -1,0 +1,33 @@
+{
+  "back": "Tüm makaleler",
+  "blocks": [
+    "Süreç Rehberi · ~2 dakika",
+    "3D Model Ne Kadar Sürer? (Kısadan Son İşleme)",
+    "\"Ne kadar sürecek?\" her müşterinin fiyattan hemen sonra sorduğu ikinci sorudur. İşte kısa cevap: Bu, ürüne ve sonunda neye ihtiyacınız olduğuna bağlıdır; ancak süreç her zaman aynı beş adımdan oluşur.",
+    "1. Adım: Özet (1 gün)",
+    "Ürünün kendisine ihtiyacımız var: her açıdan fotoğraflar, gerçek boyutlar, renkler ve malzemeler ve sonunda ihtiyacınız olan çekimler. İyi bir brifing tüm projede en büyük zaman tasarrufu sağlayan şeydir; çoğu gecikme 3D çalışmada değil burada başlar.",
+    "Adım 2: Modelleme (en büyük değişken)",
+    "Zamanın geçtiği yer burasıdır. Temiz, basit bir ürün (bir şişe, bir kavanoz, bir hoparlör) günler içinde modellenir. Sergilenmesi gereken, hareketli parçaları, karmaşık kıvrımları veya iç kısmı olan bir ürün daha uzun sürer. Hassasiyet önemlidir: Gerçek boyutlara göre oluşturulmuş bir model işleme, animasyon, AR ve <a href=\"/services\">3D yazdırma</a> için yeniden kullanılabilir. Aceleye getirilmiş bir model bunu yapamaz.",
+    "3. Adım: Malzemeler ve aydınlatma (1-3 gün)",
+    "Renderin gerçek görünmesini sağlayan malzemelerdir: kırılan cam, ışığı yakalayan fırçalanmış metal, görünür dokumaya sahip kumaş. Daha sonra aydınlatma oluşturulur: e-ticaret için stüdyo ışığı, oda takımı için sıcak yaşam tarzı ışığı, sinematik bir reklam için dramatik ışık. Bu aynı zamanda herhangi bir şeyin tam kalitede işlenmeden önce görünümün onaylandığı adımdır.",
+    "Adım 4: Oluşturma",
+    "Render süresi çözünürlük ve gerçekçiliğe bağlıdır. E-ticaret silosu görüntüleri hızlı oluşturulur; 8K'lık bir kahraman fotoğrafı veya 30 saniyelik bir sinematik animasyon, her kare ayrı ayrı işlendiğinden önemli ölçüde daha uzun sürer. Animasyon her zaman herhangi bir projede en uzun sürede teslim edilebilir; bu nedenle 15 saniyelik bir reklam ile 30 saniyelik bir reklamın <a href=\"/blog/how-much-does-3d-product-animation-cost.html\">kapsamı farklıdır</a>.",
+    "Adım 5: Düzeltmeler (dahil: 2 tur)",
+    "Her proje iki revizyon turu içerir (bir revizyon turu, bir grup değişikliğin birlikte gönderilmesi anlamına gelir; aynı anda tek bir değişiklik değil). İlk tur genellikle çerçeveleme, aydınlatma ve malzemeleri kapsar; ikincisi ayrıntıları parlatır. <a href=\"/services\"><strong>Ek revizyon turları</strong></a> ayrıca planlanır; bu nedenle özeti erken kilitlemek hem zamandan hem de kapsamdan tasarruf sağlar.",
+    "Onu daha hızlı veya daha yavaş yapan şey nedir?",
+    "<strong>Daha hızlı:</strong> eksiksiz referans fotoğrafları, gerçek boyutlar, erken onaylanan malzemeler, yanınızda tek karar verici.",
+    "<strong>Daha yavaş:</strong> eksik boyutlar, \"renge daha sonra karar vereceğiz\", render sonrası yeni çekimler isteniyor ve aynı anda beş kişiden geri bildirim alınıyor.",
+    "Tipik zaman çizelgeleri (bir söz olarak değil, bir kılavuz olarak)",
+    "<strong>Tek ürün, e-ticaret paketi (model + silo resimleri):</strong> genellikle tam bir bilgilendirme aldıktan sonra 3-5 iş günü içinde. Özetin tamamına sahip olduğumuzda zaman başlar: her açıdan fotoğraflar, gerçek boyutlar, renkler ve malzemeler.",
+    "<strong>Oda takımıyla birlikte mobilya parçası:</strong> yaklaşık bir ila iki hafta.",
+    "<strong>Sinematik animasyon (15–30s):</strong> iki ila üç hafta, çünkü animasyon ve görüntü oluşturma en fazla zaman alır.",
+    "Kesin zaman çizelgesi, iş başlamadan önce teklifte onaylanır; daha sonra asla.",
+    "<strong>Tahmin değil, tarihe mi ihtiyacınız var?</strong> Ürününüzü ve son teslim tarihinizi gönderin, biz de teklifte gerçek bir program belirleyelim. <a href=\"/contact.html\">Bir proje başlatın</a>."
+  ],
+  "alts": [
+    "Özetten son işlemeye kadar 3D üretim hattı"
+  ],
+  "title": "3D Model Ne Kadar Sürer? (Kısadan Son İşleme)",
+  "excerpt": "Bir 3D model adım adım ne kadar sürer (kısa, modelleme, malzemeler, ışıklandırma, işleme ve revizyonlar) ve onu neyin daha hızlı veya daha yavaş yaptığı.",
+  "label": "Süreç Rehberi · ~2 dakika"
+}

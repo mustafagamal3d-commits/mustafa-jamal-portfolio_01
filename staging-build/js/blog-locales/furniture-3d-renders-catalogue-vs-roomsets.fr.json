@@ -1,0 +1,38 @@
+{
+  "back": "Tous les articles",
+  "blocks": [
+    "Guide des meubles · ~3 minutes",
+    "Rendus 3D de meubles : images de catalogue ou ensembles de pièces – Ce dont votre marque a réellement besoin",
+    "Chaque marque de meubles a besoin d’images de ses produits. La question n’est jamais de savoir s’il faut obtenir des rendus, mais de quel type : des images de catalogue épurées sur un fond uni, des ensembles de pièces stylisés, ou les deux. Ils remplissent des fonctions différentes, demandent un travail différent et la plupart des marques finissent par avoir besoin des deux, mais pas pour la même raison.",
+    "Les deux livrables, expliqués",
+    "<strong>Images du catalogue (images silo)</strong> — la pièce seule, sur un fond propre, de face et sous les angles dont un acheteur a besoin pour la juger. Pas de place, pas de style, rien qui rivalise avec le produit.",
+    "<strong>Roomsets (images de style de vie)</strong> — la pièce dans une pièce stylée, avec de la lumière, un sol et les objets qui l'entourent. L'acheteur voit le canapé dans un salon, pas un canapé dans le vide.",
+    "Les deux proviennent du même modèle 3D. C’est le point le plus important : un modèle, construit une fois aux dimensions réelles, produit les deux types d’images – et plus tard, le même modèle peut être utilisé pour la RA.",
+    "À quoi servent les images du catalogue",
+    "Les images de catalogue sont les images de travail. Elles apparaissent sur la page produit, dans les fiches de comparaison, dans le catalogue commercial et partout où l’acheteur compare une pièce à une autre.",
+    "Leur travail est la cohérence. Toute une gamme – dix canapés ou vingt chaises – rendues de la même manière, sous le même angle, sous la même lumière, pour que l'acheteur puisse les comparer équitablement et que la marque ressemble à une seule marque. Cette cohérence est presque impossible avec de vraies photographies sur une large plage, car chaque jour de tournage a une lumière différente ; avec la 3D, il est intégré.",
+    "À quoi servent les ensembles de pièces",
+    "Les pièces vendent le look. Personne n’achète un canapé parce qu’il aime sa silhouette sur fond blanc – ils l’achètent parce qu’ils peuvent déjà le voir dans leur salon.",
+    "Les ensembles de pièces sont affichés sur le site Web Hero, sur les réseaux sociaux, dans les lookbooks et dans les publicités. Ce sont les images qui incitent quelqu’un à arrêter de faire défiler et à commencer à imaginer. Ils font également un travail plus silencieux : ils montrent de l'échelle. Une chaise à côté d’une table, un tapis et une lampe indiquent à l’acheteur quelle est sa taille réelle, d’une manière qu’aucune ligne dimensionnelle ne pourra jamais faire.",
+    "Ce que comprend chaque option",
+    "<strong>Images de catalogue :</strong> la pièce seule, sur un fond épuré, sous des angles cohérents pour <a href=\"/services\">comparer toute la gamme</a>.",
+    "<strong>Ensemble de pièces (roomset) :</strong> la pièce mise en scène dans un décor complet, avec architecture, lumière et mobilier d’appoint, pour <a href=\"/services\">montrer l’échelle et l’ambiance</a>.",
+    "Le périmètre exact est confirmé avant le début des travaux, jamais après.",
+    "De combien d'images vous avez besoin par pièce",
+    "Un point de départ utile pour une pièce : pour le <strong>catalogue</strong>, une vue de face, une vue de trois quarts et une vue détaillée du matériau ou de la menuiserie — les angles qui répondent « à quoi ça ressemble exactement ? Pour le <strong>roomset</strong>, une image de héros, dans le style dans lequel vivent réellement vos acheteurs.",
+    "Le nombre augmente lorsque la pièce a des options – deux tissus, trois finitions – ou lorsqu’une image doit remplir deux fonctions, par exemple un ensemble de pièces qui doit fonctionner à la fois comme héros de site Web et comme message social carré. La façon de réduire le nombre (et le coût) est de décider des prises de vue avant le début du travail, et non après le retour des premiers rendus.",
+    "Quoi envoyer",
+    "Le même brief que tout projet 3D : dimensions réelles, matériaux et finitions, et photos de référence de la pièce sous tous les angles. Pour un ensemble de pièces, ajoutez une chose supplémentaire : le style de pièce dans lequel vivent vos acheteurs, car un ensemble de pièces conçu pour un appartement du Caire et un ensemble de pièces conçu pour un appartement de Londres sont deux images différentes, même avec le même canapé. <a href=\"/blog/how-long-does-a-3d-model-take\">La durée d'un modèle</a> dépend principalement du degré de complétude de ce brief.",
+    "Comment il se connecte : un modèle, partout",
+    "Étant donné que les deux livrables proviennent d’un même modèle, le catalogue et l’ensemble de pièces ne sont jamais en désaccord : le tissu, les proportions et la couleur sont les mêmes dans les deux cas, car il s’agit du même objet.",
+    "Et le même modèle va plus loin. Il peut être placé dans le <a href=\"/blog/what-is-ar-how-does-it-increase-furniture-sales\">AR, afin que le client voie le canapé dans sa propre chambre avant d’acheter</a>. Et c’est le cœur du <a href=\"/services\">pack One Model, Everywhere</a> : un modèle 3D, 5 images détourées, 1 image lifestyle, des fichiers GLB et USDZ pour la RA et une vidéo en boucle de 15 secondes. Un modèle, construit une seule fois, qui fonctionne partout où la marque vend.",
+    "<strong>Vous ne savez pas lequel vous avez besoin ?</strong> Envoyez votre pièce et où les images seront utilisées (page produit, catalogue, réseaux sociaux) et nous vous dirons honnêtement si les images du catalogue, un ensemble de pièces ou les deux sont la bonne solution. <a href=\"/contact\">Démarrer un projet</a>."
+  ],
+  "alts": [
+    "Canapé présenté dans un décor de salon stylé",
+    "Visualisation de mobilier 3D dans une pièce stylée"
+  ],
+  "title": "Rendus 3D de meubles : images de catalogue ou ensembles de pièces – Ce dont votre marque a réellement besoin",
+  "excerpt": "Images de catalogue de meubles ou ensembles de pièces : à quoi sert chacun, ce que comprend chacun, combien d’images il faut par pièce et quand les deux sont nécessaires.",
+  "label": "Guide des meubles · ~3 minutes"
+}

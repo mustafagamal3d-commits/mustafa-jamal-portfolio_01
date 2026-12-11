@@ -1,0 +1,30 @@
+{
+  "back": "Tüm makaleler",
+  "blocks": [
+    "AR Kılavuzu · ~2 dakika",
+    "AR Nedir ve Mobilya Satışlarını Nasıl Artırır?",
+    "İnsanların internetten mobilya satın almamalarının en büyük nedeni basit: Uygun olup olmadığını bilemiyorlar. Kanepe odayı yutar mı? Renk zeminle çatışacak mı? Artırılmış gerçeklik (AR), müşteri ödemeden önce bu soruyu yanıtlıyor ve bu nedenle mobilya markaları onu hızla benimsiyor.",
+    "AR gerçekte nedir?",
+    "AR, bir müşterinin telefonunu oturma odasına doğrultmasına ve orada duran kanepenizin, masanızın veya yatağınızın doğru boyutta, doğru renkte ve doğru kumaşta gerçek ölçekli 3D modelini görmesine olanak tanır. Desteklenen telefonlara uygulama yüklenmesi gerekmez: iPhone'da ürün sayfasından açılır, Android'de ise ARCore'u destekleyen bir cihaza ihtiyaç vardır. Uygulama içi tarayıcıların (Instagram, Facebook) bazen AR'nin açılmasını engellediğini unutmayın; müşterilerin bağlantıyı telefonlarının ana tarayıcısında açması gerekir. Arkasındaki dosyalar GLB (web ve Android için) ve USDZ'dir (Apple için) — iki format, bir model. <a href=\"/blog/glb-vs-usdz.html\">İki formatın farklılıkları</a>.",
+    "Neden daha fazla mobilya satıyor?",
+    "<strong>Güven, tahmin etmenin yerini alır.</strong> Odasındaki kanepeyi zaten \"görmüş\" bir müşteri, satın almaya, düz bir fotoğrafa bakıp hayal kuran bir müşteriden çok daha yakındır. Mobilya müşterilerinin tereddüt etmesinin en yaygın nedenlerinden biri olan boyut sorusu saniyeler içinde yanıtlanıyor.",
+    "<strong>Daha az sürpriz, daha az iade.</strong> Mobilya iadelerinin yaygın bir nedeni, parçanın gerçek hayatta ekrandakinden farklı görünmesidir: yanlış ölçek, müşterinin ışığında yanlış renk. AR, ölçek sürprizini azaltır ve renk, müşterinin kendi odasında gerçek ölçekte gösterilir; ancak modelin doğruluğuna ve telefonun izleme ve aydınlatmasına bağlı olduğundan ekrandaki tam gölge yaklaşıktır.",
+    "<strong>Gezinmeyi bir deneyime dönüştürür.</strong> \"Odanızda görüntüleyin\" düğmesinin bulunduğu bir ürün sayfası, statik fotoğraf galerisinden çok daha ilgi çekicidir. Müşteriler sayfada daha uzun süre kalıyor, paylaşıyor ve sayfaya geri dönüyor.",
+    "Bir markanın başlaması gerekenler",
+    "Üç şey:",
+    "Ürünün <strong>A temiz, doğru 3D modeli</strong> — doğru malzemelerle gerçek boyutlara göre üretilmiştir.",
+    "<strong>Optimize edilmiş AR dosyaları</strong> — sıkıştırılmış ve GLB ve USDZ'ye dönüştürülmüş model, bir telefona saniyeler içinde yüklenebilecek kadar hafiftir.",
+    "Ürün sayfasındaki <strong>A düğmesi</strong> — Müşterilerin bulabilmesi için \"AR'da Görüntüle\" veya ambalajın üzerindeki bir QR kodu.",
+    "Mevcut modeller sıfırdan yeniden oluşturmak yerine genellikle AR için optimize edilebilir. MJ Studio'da <a href=\"/services#service-optimization\"><strong>optimizasyon ve AR'ye hazır teslimat</strong></a>, mevcut modelin GLB ve USDZ için hazırlanmasını kapsar; <strong><a href=\"/services#service-optimization\">yeni AR'ye hazır model</a></strong> ise modelin sıfırdan oluşturulup AR için optimize edilmesini kapsar.",
+    "Sonuç olarak",
+    "AR, iyi fotoğrafların yerini almaz; fotoğrafların cevaplayamadığı tek soruyu yanıtlar: \"Bu BENİM evimde nasıl görünecek?\" Mobilya markaları için bu cevap, ziyaretçi ile alıcı arasındaki farktır.",
+    "<strong>Kataloğunuz için AR'yi mi istiyorsunuz?</strong> MJ Studio, ürünlerinizi AR için optimize edilmiş tek bir ana modelden AR'ye hazır modellere (GLB ve USDZ dahil) dönüştürür. <a href=\"/services#service-optimization\">Optimizasyon ve AR-Ready'ye bakın</a> veya <a href=\"/contact.html\">Bir proje başlatın</a>."
+  ],
+  "alts": [
+    "Oturma odasındaki kanepe — AR'ye hazır 3 boyutlu mobilya görselleştirmesi",
+    "E-ticaret ve AR için 3 boyutlu mobilya görselleştirmesi"
+  ],
+  "title": "AR Nedir ve Mobilya Satışlarını Nasıl Artırır?",
+  "excerpt": "Artırılmış gerçeklik, mobilya markalarının daha fazla satış yapmasına nasıl yardımcı oluyor: Müşteriler kanepeyi satın almadan önce kendi odalarında görüyor, daha az iade ve daha fazla güven sağlıyor.",
+  "label": "AR Kılavuzu · ~2 dakika"
+}

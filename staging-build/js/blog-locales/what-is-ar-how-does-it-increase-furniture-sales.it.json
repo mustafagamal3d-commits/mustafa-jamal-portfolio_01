@@ -1,0 +1,30 @@
+{
+  "back": "Tutti gli articoli",
+  "blocks": [
+    "Guida AR · ~2 minuti",
+    "Cos'è l'AR e come aumenta le vendite di mobili?",
+    "Il motivo principale per cui le persone non acquistano mobili online è semplice: non riescono a capire se vanno bene. Il divano inghiottirà la stanza? Il colore stona con il pavimento? La realtà aumentata (AR) risponde a questa domanda prima che il cliente paghi ed è per questo che i marchi di mobili la stanno adottando rapidamente.",
+    "Cos’è realmente l’AR",
+    "L'AR consente a un cliente di puntare il telefono verso il soggiorno e vedere un modello 3D in scala reale del tuo divano, tavolo o letto proprio lì, nella giusta dimensione, nel giusto colore, nel giusto tessuto. Nessuna app da installare sui telefoni supportati: su iPhone si apre dalla pagina prodotto, su Android necessita di un dispositivo che supporti ARCore. Tieni presente che i browser in-app (Instagram, Facebook) a volte bloccano l'apertura di AR: i clienti devono aprire il collegamento nel browser principale del proprio telefono. I file dietro di esso sono GLB (per web e Android) e USDZ (per Apple): due formati, un modello. <a href=\"/blog/glb-vs-usdz.html\">Differenza tra i due formati</a>.",
+    "Perché vende più mobili",
+    "<strong>La fiducia sostituisce le supposizioni.</strong> Un cliente che ha già \"visto\" il divano nella sua stanza è molto più vicino all'acquisto di uno che fissa una foto piatta e immagina. Alla domanda sulle dimensioni, uno dei motivi più comuni per cui gli acquirenti di mobili esitano, viene data risposta in pochi secondi.",
+    "<strong>Meno sorprese, meno resi.</strong> Una ragione comune per cui si verificano resi di mobili è che il pezzo sembrava diverso nella vita reale rispetto allo schermo: scala sbagliata, colore sbagliato alla luce del cliente. L'AR riduce la sorpresa della scala e il colore viene mostrato in scala reale nella stanza del cliente, anche se la tonalità esatta sullo schermo è approssimativa, poiché dipende dalla precisione del modello e dal tracciamento e dall'illuminazione del telefono.",
+    "<strong>Trasforma la navigazione in un'esperienza.</strong> Una pagina di prodotto con il pulsante \"Visualizza nella tua stanza\" è semplicemente più coinvolgente di una galleria di foto statiche. I clienti trascorrono più tempo sulla pagina, la condividono e tornano su di essa.",
+    "Ciò di cui un marchio ha bisogno per iniziare",
+    "Tre cose:",
+    "<strong>A modello 3D pulito e accurato</strong> del prodotto: costruito secondo dimensioni reali, con i materiali giusti.",
+    "<strong>Ofile AR ottimizzati</strong>: il modello compresso e convertito in GLB e USDZ, sufficientemente leggero da poter essere caricato su un telefono in pochi secondi.",
+    "Pulsante <strong>A sulla pagina del prodotto</strong> — \"Visualizza in AR\" o un codice QR sulla confezione, così i clienti lo trovano.",
+    "I modelli esistenti possono di solito essere ottimizzati per la realtà aumentata invece di essere ricostruiti da zero. Presso MJ Studio, l'<a href=\"/services#service-optimization\"><strong>ottimizzazione e la consegna pronta per la realtà aumentata</strong></a> riguarda un modello già esistente, mentre un <strong><a href=\"/services#service-optimization\">nuovo modello pronto per la realtà aumentata</a></strong> viene creato da zero, già pensato per quel tipo di visualizzazione.",
+    "La conclusione",
+    "L'AR non sostituisce le belle foto: risponde all'unica domanda che le foto non possono: \"come apparirà nella MIA casa?\" Per i marchi di mobili, questa risposta è la differenza tra un visitatore e un acquirente.",
+    "<strong>Vuoi AR per il tuo catalogo?</strong> MJ Studio trasforma i tuoi prodotti in modelli predisposti per AR (GLB e USDZ inclusi) da un modello principale, ottimizzato per AR. <a href=\"/services#service-optimization\">Vedi Ottimizzazione e AR-Ready</a> o <a href=\"/contact.html\">avvia un progetto</a>."
+  ],
+  "alts": [
+    "Divano in soggiorno: visualizzazione di mobili 3D predisposta per AR",
+    "Visualizzazione di mobili 3D per e-commerce e AR"
+  ],
+  "title": "Cos'è l'AR e come aumenta le vendite di mobili?",
+  "excerpt": "Come la realtà aumentata aiuta i brand di arredamento a vendere di più: i clienti vedono il divano nella propria stanza prima di acquistarlo, con meno resi e più fiducia.",
+  "label": "Guida AR · ~2 minuti"
+}

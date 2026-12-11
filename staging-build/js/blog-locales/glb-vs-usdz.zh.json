@@ -1,0 +1,37 @@
+{
+  "back": "所有文章",
+  "blocks": [
+    "AR 指南·~2 分钟",
+    "GLB 与 USDZ — 有什么区别，为什么您的客户需要两者？",
+    "如果您曾经听说过“我们需要 GLB 和 USDZ”并想知道这意味着什么，这是简短的版本：这两种文件格式可让客户在手机上以增强现实方式查看您的产品。两者你都需要——原因如下。",
+    "GLB：Android 和网络",
+    "GLB 是适用于 Android 手机和网络上 3D 查看器的格式。如果客户在 Android 手机上打开您的产品页面，或者在浏览器中旋转您的产品，则 GLB 正在执行这项工作。它也是大多数 3D 工具和平台本身使用的格式，这使其成为标准起点：一个 GLB 文件，几乎可以在除 Apple AR 之外的任何地方使用。",
+    "USDZ：iPhone 和 iPad",
+    "USDZ 是 Apple 的格式。当 iPhone 用户点击产品页面上的“在房间中查看”时，手机会在 AR Quick Look 中打开 USDZ 文件 - 无需应用程序，无需下载。 iPhone 在美国和英国等主要市场的购物者中占有很大份额（Android 是全球最大的），因此跳过 USDZ 意味着跳过很大一部分客户。",
+    "差异在一张表中",
+    "",
+    "GLB",
+    "美元Z",
+    "<strong>适用于</strong>",
+    "Android、网络浏览器、大多数 3D 平台",
+    "iPhone、iPad（AR 快速查看）",
+    "<strong>最适合</strong>",
+    "产品查看器，Android AR",
+    "Apple AR，iOS 上的“查看您的房间”",
+    "<strong>如果跳过的话</strong>",
+    "Android 和 Web 客户无法在 AR 中查看产品",
+    "iPhone 客户无法在 AR 中查看产品",
+    "实用点",
+    "品牌不会选择其中之一。它通过同一个 3D 模型提供这两种服务 - 这就是一次构建模型并在任何地方提供模型的全部意义所在。该模型经过一次建模和纹理处理，然后导出为 GLB 和 USDZ，每一个都经过优化，因此可以在几秒钟而不是几分钟内加载到手机上。如果您销售家具，这就是产品页面上的 <a href=\"/blog/what-is-ar-how-does-it-increase-furniture-sales.html\">AR 视图 </a> 发挥作用的原因 - 客户在购买之前可以在自己的房间中看到该作品。",
+    "在 MJ Studio，每次 AR 就绪交付都包含这两种格式。现有模型可做<a href=\"/services#service-optimization\"><strong>优化处理</strong></a>，也可以<a href=\"/services#service-optimization\"><strong>新建 AR 就绪模型</strong></a>。启动套餐（<a href=\"/services#service-ecommerce\">电商服务</a>）包括 GLB；USDZ 随完整套餐（<a href=\"/services#service-ecommerce\">完整套餐范围</a>）提供——因此，如果您需要两种格式，请选择完整套餐。",
+    "订购前要检查的一件事",
+    "如果供应商为您提供“AR”并且仅提供一种格式，那么您的一半客户将无法使用它。请求这两个文件并进行测试：在 Android 手机上打开 GLB，在 iPhone 上打开 USDZ，然后检查尺寸、颜色和材料是否与您的真实产品相符。",
+    "<strong>想要您的 AR 产品吗？</strong> MJ Studio 通过单一模型提供 GLB 和 USDZ - 为您的产品页面做好准备。 <a href=\"/services#service-optimization\">查看优化和 AR 就绪</a> 或 <a href=\"/contact.html\">开始项目</a>。"
+  ],
+  "alts": [
+    "支持 AR 的家具模型 - 适用于手机的 GLB 和 USDZ 文件"
+  ],
+  "title": "GLB 与 USDZ — 有什么区别，为什么您的客户需要两者？",
+  "excerpt": "GLB 和 USDZ 是您的客户需要的两种 AR 文件格式。一个涵盖 Android 和网络，另一个涵盖 iPhone。用简单的语言来说，这就是区别。",
+  "label": "AR 指南·~2 分钟"
+}

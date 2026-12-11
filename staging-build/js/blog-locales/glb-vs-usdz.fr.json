@@ -1,0 +1,37 @@
+{
+  "back": "Tous les articles",
+  "blocks": [
+    "Guide AR · ~2 minutes",
+    "GLB vs USDZ : quelle est la différence et pourquoi votre client a-t-il besoin des deux ?",
+    "Si vous avez déjà entendu « nous avons besoin du GLB et de l'USDZ » et que vous vous demandez ce que cela signifie, voici la version courte : ce sont les deux formats de fichiers qui permettent aux clients de visualiser votre produit en réalité augmentée sur leur téléphone. Vous avez besoin des deux – et voici pourquoi.",
+    "GLB : Android et le Web",
+    "GLB est le format destiné aux téléphones Android et aux visionneuses 3D sur le Web. Si un client ouvre votre page produit sur un téléphone Android ou fait pivoter votre produit dans le navigateur, c'est GLB qui fait le travail. C'est également le format que la plupart des outils et plateformes 3D parlent nativement, ce qui en fait le point de départ standard : un fichier GLB, utilisable presque partout sauf dans l'AR d'Apple.",
+    "USDZ : iPhone et iPad",
+    "USDZ est le format d'Apple. Lorsqu'un utilisateur d'iPhone appuie sur « Afficher dans votre chambre » sur la page de votre produit, le téléphone ouvre le fichier USDZ dans AR Quick Look – pas d'application, pas de téléchargement. Les iPhones représentent une part importante des acheteurs sur des marchés clés comme les États-Unis et le Royaume-Uni (Android est le plus grand au monde), donc ignorer l'USDZ signifie ignorer une grande partie de vos clients.",
+    "La différence, dans un seul tableau",
+    "",
+    "GLB",
+    "USDZ",
+    "<strong>Fonctionne sur</strong>",
+    "Android, navigateurs Web, la plupart des plateformes 3D",
+    "iPhone, iPad (AR Aperçu rapide)",
+    "<strong>Idéal pour</strong>",
+    "Visionneuses de produits, Android AR",
+    "Apple AR, \"afficher dans votre chambre\" sur iOS",
+    "<strong>Si vous l'ignorez</strong>",
+    "Les clients Android et Web ne peuvent pas voir le produit en AR",
+    "Les clients iPhone ne peuvent pas voir le produit en AR",
+    "Le point pratique",
+    "Une marque ne choisit pas l’un ou l’autre. Il offre les deux, à partir du même modèle 3D – c’est tout l’intérêt de construire le modèle une fois et de le diffuser partout. Le modèle est modélisé et texturé une fois, puis exporté au format GLB et USDZ, chacun optimisé pour qu'il se charge sur un téléphone en quelques secondes au lieu de quelques minutes. Si vous vendez des meubles, c'est ce qui fait fonctionner la vue <a href=\"/blog/what-is-ar-how-does-it-increase-furniture-sales.html\">AR sur votre page produit</a> : le client voit la pièce dans sa propre chambre avant d'acheter.",
+    "Chez MJ Studio, chaque livraison prête pour la réalité augmentée inclut les deux formats. L’<a href=\"/services#service-optimization\"><strong>optimisation d’un modèle existant</strong></a> prépare le fichier pour le web et la RA, et un <strong><a href=\"/services#service-optimization\">nouveau modèle prêt pour l’AR</a></strong> est construit dès le départ pour ces usages. Chez MJ Studio, le <a href=\"/services#service-ecommerce\">pack de lancement</a> comprend le GLB ; l’USDZ est livré avec le <a href=\"/services#service-ecommerce\">pack complet</a> — donc si vous avez besoin des deux formats, choisissez le pack complet.",
+    "Une chose à vérifier avant de commander",
+    "Si un fournisseur vous propose du « AR » et ne livre qu’un seul format, la moitié de vos clients ne pourront pas l’utiliser. Demandez les deux fichiers et testez-les : ouvrez le GLB sur un téléphone Android et l'USDZ sur un iPhone et vérifiez que la taille, la couleur et les matériaux correspondent à votre produit réel.",
+    "<strong>Vous voulez vos produits en AR ?</strong> MJ Studio propose GLB et USDZ à partir d'un seul modèle — prêt pour vos pages de produits. <a href=\"/services#service-optimization\">Voir Optimisation et AR-Ready</a> ou <a href=\"/contact.html\">démarrer un projet</a>."
+  ],
+  "alts": [
+    "Modèle de mobilier compatible AR – fichiers GLB et USDZ pour téléphones"
+  ],
+  "title": "GLB vs USDZ : quelle est la différence et pourquoi votre client a-t-il besoin des deux ?",
+  "excerpt": "GLB et USDZ sont les deux formats de fichiers AR dont vos clients ont besoin. L’un couvre Android et le Web, l’autre couvre l’iPhone. Voici la différence, en langage clair.",
+  "label": "Guide AR · ~2 minutes"
+}

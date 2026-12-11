@@ -1,0 +1,38 @@
+{
+  "back": "Todos los artículos",
+  "blocks": [
+    "Guía de muebles · ~3 minutos",
+    "Representaciones 3D de muebles: imágenes de catálogo frente a conjuntos de habitaciones: lo que realmente necesita su marca",
+    "Toda marca de muebles necesita imágenes de sus productos. La pregunta nunca es si obtener renderizados, sino de qué tipo: imágenes de catálogo limpias sobre un fondo liso, conjuntos de habitaciones con estilo o ambos. Realizan trabajos diferentes, cuestan cantidades diferentes y la mayoría de las marcas terminan necesitando ambos, pero no por la misma razón.",
+    "Los dos entregables, explicados.",
+    "<strong>Imágenes del catálogo (imágenes de silo)</strong>: la pieza sola, sobre un fondo limpio, desde el frente y los ángulos que el comprador necesita para juzgarla. Sin espacio, sin estilo, nada que compita con el producto.",
+    "<strong>Roomsets (imágenes de estilo de vida)</strong>: la pieza en una habitación con estilo, con luz, piso y objetos a su alrededor. El comprador ve el sofá en un salón, no un sofá en el vacío.",
+    "Ambos provienen del mismo modelo 3D. Ese es el punto que más importa: un modelo, construido una vez en dimensiones reales, produce ambos tipos de imágenes y, más adelante, el mismo modelo se puede utilizar para AR.",
+    "Para qué sirven las imágenes del catálogo",
+    "Las imágenes del catálogo son las imágenes de trabajo. Van en la página del producto, en la lista de precios, en el catálogo comercial y en cualquier lugar donde el comprador esté comparando una pieza con otra.",
+    "Su trabajo es la coherencia. Toda una gama (diez sofás o veinte sillas) renderizada de la misma manera, en el mismo ángulo, bajo la misma luz, para que el comprador pueda compararlos de manera justa y la marca parezca una sola. Esa coherencia es casi imposible con la fotografía real en todos los rangos, porque cada día de sesión tiene una luz diferente; con 3D está integrado.",
+    "Para qué sirven los juegos de habitaciones",
+    "Los juegos de habitaciones venden el estilo. Nadie compra un sofá porque le guste su silueta sobre un fondo blanco, lo compran porque ya lo pueden ver en su salón.",
+    "Los conjuntos de habitaciones aparecen en el sitio web principal, en las redes sociales, en lookbooks y en anuncios. Son las imágenes que hacen que alguien deje de desplazarse y empiece a imaginar. También hacen un trabajo más silencioso: muestran escala. Una silla al lado de una mesa, una alfombra y una lámpara le dicen al comprador qué tan grande es realmente, de una manera que ninguna línea dimensional lo hará jamás.",
+    "Qué incluye cada uno",
+    "<strong>Imágenes de catálogo:</strong> la pieza sobre fondo limpio, con ángulos coherentes para comparar toda la gama. <a href=\"/services\">Ver servicios de muebles</a>.",
+    "<strong>Roomset:</strong> la pieza dentro de una estancia completa, con arquitectura, luz y decoración a su alrededor. <a href=\"/services\">Ver servicios de muebles</a>.",
+    "El alcance exacto se confirma en el presupuesto antes de comenzar el trabajo, nunca después.",
+    "¿Cuántas imágenes necesitas por pieza?",
+    "Un punto de partida útil para una pieza: para el <strong>catalogar</strong>, una vista frontal, una vista de tres cuartos y una toma detallada del material o la carpintería: los ángulos que responden \"¿cómo se ve exactamente?\" Para el <strong>juego de habitaciones</strong>, una imagen principal, en el estilo en el que realmente viven sus compradores.",
+    "El número aumenta cuando la pieza tiene opciones (dos telas, tres acabados) o cuando una imagen tiene que cumplir dos funciones, por ejemplo, un juego de habitación que debe funcionar como héroe de un sitio web y como publicación social cuadrada. La forma de mantener el conteo (y el costo) bajo es decidir las tomas antes de que comience el trabajo, no después de que lleguen los primeros renderizados.",
+    "que enviar",
+    "El mismo briefing que cualquier proyecto 3D: dimensiones, materiales y acabados reales, y fotografías de referencia de la pieza desde todos los ángulos. Para un juego de habitaciones, agregue una cosa más: el estilo de la habitación en la que viven sus compradores, porque un juego de habitaciones diseñado para un apartamento en El Cairo y un juego de habitaciones diseñado para un apartamento en Londres son dos imágenes diferentes, incluso con el mismo sofá en ellos. <a href=\"/blog/how-long-does-a-3d-model-take\">El tiempo que tarda un modelo</a> depende principalmente de qué tan completo sea este informe.",
+    "Cómo se conecta: un modelo, en todas partes",
+    "Debido a que ambos productos provienen de un modelo, el catálogo y el juego de habitación nunca difieren entre sí: la tela, las proporciones y el color son los mismos en ambos, porque son el mismo objeto.",
+    "Y el mismo modelo va más allá. Se puede colocar en <a href=\"/blog/what-is-ar-how-does-it-increase-furniture-sales\">AR, así el cliente ve el sofá en su propia habitación antes de comprar</a>. Y es el núcleo del paquete <a href=\"/services\">One Model, Everywhere</a>: un modelo 3D, 5 imágenes de silo, 1 imagen de estilo de vida, archivos GLB y USDZ para AR y un video en bucle de 15 segundos. Un modelo, construido una vez, que funciona en todos los lugares donde vende la marca.",
+    "<strong>¿No estás seguro de cuál necesitas?</strong> Envía tu pieza y dónde se utilizarán las imágenes (página del producto, catálogo, redes sociales) y te diremos honestamente si las imágenes del catálogo, un juego de habitación o ambas son la decisión correcta. <a href=\"/contact\">Iniciar un proyecto</a>."
+  ],
+  "alts": [
+    "Sofá mostrado en una elegante sala de estar",
+    "Visualización de muebles en 3D en una habitación decorada"
+  ],
+  "title": "Representaciones 3D de muebles: imágenes de catálogo frente a conjuntos de habitaciones: lo que realmente necesita su marca",
+  "excerpt": "Imágenes de catálogo de muebles o juegos de habitaciones: para qué sirve cada uno, qué incluye cada uno, cuántas imágenes necesita por pieza y cuándo necesita ambas.",
+  "label": "Guía de muebles · ~3 minutos"
+}

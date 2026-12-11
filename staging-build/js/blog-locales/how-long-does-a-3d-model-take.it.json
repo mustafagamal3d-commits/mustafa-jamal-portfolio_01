@@ -1,0 +1,33 @@
+{
+  "back": "Tutti gli articoli",
+  "blocks": [
+    "Guida al processo · ~2 minuti",
+    "Quanto tempo impiega un modello 3D? (Dal brief al render finale)",
+    "\"Quanto tempo ci vorrà?\" è la seconda domanda che ogni cliente si pone, subito dopo il prezzo. Ecco la risposta breve: dipende dal prodotto e da ciò di cui hai bisogno alla fine, ma il processo è sempre lo stesso in cinque passaggi.",
+    "Fase 1: Il brief (1 giorno)",
+    "Abbiamo bisogno del prodotto stesso: foto da tutte le angolazioni, dimensioni reali, colori e materiali, e alla fine gli scatti che ti servono. Un buon brief è il più grande risparmio di tempo nell’intero progetto: la maggior parte dei ritardi inizia qui, non nel lavoro 3D.",
+    "Passaggio 2: modellazione (la variabile più grande)",
+    "Qui è dove va il tempo. Un prodotto pulito e semplice – una bottiglia, un barattolo, un altoparlante – viene modellato in pochi giorni. Un prodotto con parti mobili, curve complesse o interni che devono essere mostrati richiede più tempo. La precisione è importante: un modello costruito in dimensioni reali può essere riutilizzato per rendering, animazioni, AR e <a href=\"/services\">Stampa 3D</a>. Un modello affrettato non può.",
+    "Fase 3: materiali e illuminazione (1–3 giorni)",
+    "Sono i materiali a rendere reale il render: vetro che rifrange, metallo spazzolato che cattura la luce, tessuto con trama a vista. Quindi viene creata l'illuminazione: luce da studio per l'e-commerce, luce calda e lifestyle per un set di stanze, luce drammatica per una pubblicità cinematografica. Questo è anche il passaggio in cui l'aspetto viene approvato, prima che qualsiasi cosa venga renderizzata alla massima qualità.",
+    "Passaggio 4: rendering",
+    "Il tempo di rendering dipende dalla risoluzione e dal realismo. Il rendering delle immagini dei silo di e-commerce è veloce; un'immagine fissa di un eroe 8K o un'animazione cinematografica di 30 secondi richiedono molto più tempo, perché ogni fotogramma viene renderizzato individualmente. L'animazione è sempre il risultato più lungo in qualsiasi progetto: ecco perché uno spot di 15 secondi e una pubblicità di 30 secondi hanno un prezzo <a href=\"/blog/how-much-does-3d-product-animation-cost.html\"> diverso</a>.",
+    "Fase 5: Revisioni (inclusi: 2 turni)",
+    "Ogni progetto include due cicli di revisione (un ciclo di revisione significa un insieme raggruppato di modifiche inviate insieme, non una singola modifica alla volta). Il primo ciclo riguarda di solito inquadratura, illuminazione e materiali; il secondo rifinisce i dettagli. I cicli aggiuntivi vengono concordati come lavoro extra (vedi la pagina dei <a href=\"/services\"><strong>servizi</strong></a>): definire bene il brief fin dall'inizio fa risparmiare tempo ed evita rifacimenti.",
+    "Cosa lo rende più veloce o più lento",
+    "<strong>Più veloce:</strong> foto di riferimento complete, dimensioni reali, materiali approvati in anticipo, un decisore al tuo fianco.",
+    "<strong>lower:</strong> dimensioni mancanti, \"decideremo il colore più tardi\", nuovi scatti richiesti dopo il rendering e feedback da cinque persone contemporaneamente.",
+    "Tempistiche tipiche (come guida, non come promessa)",
+    "<strong>Prodotto singolo, pacchetto e-commerce (modello + immagini silo):</strong> in genere 3-5 giorni lavorativi dalla ricezione del brief completo. Il tempo inizia quando abbiamo il brief completo: foto da tutte le angolazioni, dimensioni reali, colori e materiali.",
+    "<strong>Mobile con set di stanze:</strong> circa una o due settimane.",
+    "<strong>Animazione cinematografica (15-30 anni):</strong> da due a tre settimane, perché l'animazione e il rendering richiedono più tempo.",
+    "La tempistica esatta è confermata nel preventivo, prima dell'inizio dei lavori, mai dopo.",
+    "<strong>Hai bisogno di una data, non di un'ipotesi?</strong> Invia il tuo prodotto e la scadenza e confermeremo un programma reale nel preventivo. <a href=\"/contact.html\">Avvia un progetto</a>."
+  ],
+  "alts": [
+    "Pipeline di produzione 3D: dal brief al rendering finale"
+  ],
+  "title": "Quanto tempo impiega un modello 3D? (Dal brief al render finale)",
+  "excerpt": "Quanto tempo richiede un modello 3D, passo dopo passo - brief, modellazione, materiali, illuminazione, rendering e revisioni - e cosa lo rende più veloce o più lento.",
+  "label": "Guida al processo · ~2 minuti"
+}

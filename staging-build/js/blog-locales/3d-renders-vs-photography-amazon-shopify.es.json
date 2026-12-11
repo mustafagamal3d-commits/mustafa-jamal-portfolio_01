@@ -1,0 +1,30 @@
+{
+  "back": "Todos los artículos",
+  "blocks": [
+    "Guía de comercio electrónico · ~2 minutos",
+    "Renders 3D versus fotografía de productos para Amazon y Shopify",
+    "Si vendes en Amazon o Shopify, tus imágenes son tu vendedor. La pregunta es cómo hacerlos: ¿una sesión de fotos o renders 3D? Aquí está la comparación honesta.",
+    "Alcance y esfuerzo",
+    "Una sesión de fotos significa un estudio, un fotógrafo, un estilista, enviar su producto de un lado a otro, y cada nuevo color significa una nueva muestra y una nueva configuración. En MJ Studio, el <a href=\"/services#service-ecommerce\"><strong>paquete de lanzamiento 3D</strong></a> incluye el modelo, 5 renderizados de silo en total en su combinación de colores principal, el modelo entregado en 2 combinaciones de colores y solo GLB; el <strong><a href=\"/services#service-ecommerce\">paquete completo</a></strong> añade una escena de estilo de vida, primeros planos macro y USDZ. Esas 5 imágenes de silo salen del mismo modelo (<a href=\"/services#service-ecommerce\">un solo activo 3D</a> para las 5 imágenes), además de las 2 combinaciones de colores y el GLB incluidos. Para un solo producto en un solo color, una sesión de fotos puede resultar más sencilla; el 3D gana cuando hay combinaciones de colores o variantes, o un catálogo grande. Aquí, «por producto» (comercio electrónico) y «por modelo» (AR/impresión) significan la misma unidad: un producto, un modelo 3D. (Alcance completo de cada paquete en la <a href=\"/services\">página de servicios</a>.) ¿Nueva combinación de colores después de eso? Un nuevo renderizado, no una nueva toma.",
+    "Consistencia",
+    "Amazon exige que la imagen principal tenga un fondo blanco puro (RGB 255, 255, 255) y que el producto ocupe al menos el 85% del marco, y los blancos y la iluminación inconsistentes en un catálogo perjudican el listado. En 3D, la iluminación, el ángulo y el fondo blanco puro (RGB 255) son idénticos en todo el catálogo: 10 productos o 200. La fotografía varía de una toma a otra: luces diferentes, sombras diferentes, blancos diferentes.",
+    "Una advertencia sobre la imagen principal: la regla escrita de Amazon exige una fotografía profesional del producto real para el espacio de la imagen principal y prohíbe ilustraciones y maquetas. No nombra explícitamente renderizados 3D y los vendedores no están de acuerdo sobre si se aceptan allí renderizados fotorrealistas. Los renderizados 3D son seguros y estándar para imágenes secundarias, contenido A+ y vista 3D, pero consulta la guía de estilo de tu categoría en Seller Central antes de confiar en un renderizado para la imagen principal.",
+    "Variaciones",
+    "Aquí es donde el 3D gana por completo. Un modelo le ofrece todos los colores, todos los ángulos, todos los idiomas de las etiquetas y los archivos AR (<a href=\"/blog/glb-vs-usdz.html\">GLB y USDZ</a>) que permiten a los clientes colocar el producto en su habitación desde el listado. La fotografía te ofrece una sola toma; El 3D te ofrece un sistema.",
+    "Velocidad",
+    "Una sesión de fotos lleva semanas programarla y días realizarla. Un modelo 3D, una vez construido, produce nuevas imágenes en horas. ¿Necesita un ángulo infográfico, un recorte transparente o una escena de estilo de vida para un lanzamiento la próxima semana? Viene del mismo modelo.",
+    "Cuando la fotografía todavía gana",
+    "La excepción: si el punto de venta de su producto es un material real que es difícil de reproducir (textura hecha a mano, piedra natural, comida), la fotografía aún puede ser la mejor opción. Y algunos mercados y clientes simplemente confían más en las fotos para determinadas categorías. La respuesta correcta depende de su producto, no de la ideología.",
+    "El resultado final",
+    "Para la mayoría de los productos físicos (cosméticos, electrónicos, muebles, embalajes), los renderizados 3D son más baratos por imagen, perfectamente consistentes, infinitamente variables y preparados para AR. La fotografía gana con tomas únicas y en las que las texturas son críticas. Muchas marcas ahora utilizan ambos: 3D para el catálogo y AR, fotografía para el estilo de vida del héroe.",
+    "<strong>¿Quieres renderizados para tus listados?</strong> MJ Studio crea paquetes 3D listos para Amazon y Shopify a partir de un solo modelo: imágenes de silo, escenas de estilo de vida y archivos AR incluidos en el paquete completo (GLB + USDZ); el paquete de lanzamiento incluye GLB. <a href=\"/services#service-ecommerce\">Ver Visualización de comercio electrónico</a> o <a href=\"/contact.html\">iniciar un proyecto</a>.",
+    "Explore <a href=\"/services#service-ecommerce\">Servicios de visualización de comercio electrónico</a> y vea nuestro proyecto <a href=\"/projects/ecommerce-white-background-renders/\">Amazon y Shopify</a>."
+  ],
+  "alts": [
+    "Representaciones de productos de comercio electrónico en 3D para listados de Amazon y Shopify",
+    "Producto de manteca de karité: paquete 3D con fondo blanco"
+  ],
+  "title": "Renders 3D versus fotografía de productos para Amazon y Shopify",
+  "excerpt": "¿Renderizados 3D o una sesión de fotos para tus listados de Amazon y Shopify? Alcance, consistencia, variaciones y AR, comparados uno al lado del otro.",
+  "label": "Guía de comercio electrónico · ~2 minutos"
+}

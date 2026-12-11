@@ -1,0 +1,33 @@
+{
+  "back": "Alle Artikel",
+  "blocks": [
+    "Prozessanleitung · ~2 Minuten",
+    "Wie lange dauert ein 3D-Modell? (Vom Briefing bis zum endgültigen Rendering)",
+    "„Wie lange wird es dauern?“ ist die zweite Frage, die sich jeder Kunde stellt, direkt nach dem Umfang. Hier ist die kurze Antwort: Es hängt vom Produkt ab und davon, was Sie am Ende benötigen – aber der Prozess besteht immer aus denselben fünf Schritten.",
+    "Schritt 1: Das Briefing (1 Tag)",
+    "Wir brauchen das Produkt selbst: Fotos aus allen Blickwinkeln, reale Maße, Farben und Materialien und am Ende die Aufnahmen, die Sie brauchen. Ein gutes Briefing ist die größte Zeitersparnis im gesamten Projekt – die meisten Verzögerungen beginnen hier und nicht bei der 3D-Arbeit.",
+    "Schritt 2: Modellierung (die größte Variable)",
+    "Hier vergeht die Zeit. Ein sauberes, einfaches Produkt – eine Flasche, ein Glas, ein Lautsprecher – wird in wenigen Tagen modelliert. Ein Produkt mit beweglichen Teilen, komplexen Kurven oder einem Innenleben, das gezeigt werden muss, dauert länger. Auf Präzision kommt es an: Ein in realen Abmessungen erstelltes Modell kann für Renderings, Animationen, AR und <a href=\"/services\">3D-Druck</a> wiederverwendet werden. Ein überstürztes Modell kann das nicht.",
+    "Schritt 3: Materialien und Beleuchtung (1–3 Tage)",
+    "Es sind die Materialien, die den Putz echt aussehen lassen: Glas, das bricht, gebürstetes Metall, das Licht einfängt, Stoff mit sichtbarer Webart. Dann wird die Beleuchtung gebaut – Studiolicht für E-Commerce, warmes Lifestyle-Licht für ein Raumset, dramatisches Licht für eine Kinowerbung. Dies ist auch der Schritt, in dem das Erscheinungsbild genehmigt wird, bevor etwas in voller Qualität gerendert wird.",
+    "Schritt 4: Rendern",
+    "Die Renderzeit hängt von der Auflösung und dem Realismus ab. E-Commerce-Silobilder werden schnell gerendert; ein 8K-Hero-Bild oder eine 30-sekündige Kinoanimation dauert deutlich länger, da jedes Bild einzeln gerendert wird. Animation ist bei jedem Projekt immer die längste Lieferung – deshalb ist ein 15-Sekunden-Spot <a href=\"/blog/how-much-does-3d-product-animation-cost.html\">weniger aufwendig</a> als eine 30-Sekunden-Werbung.",
+    "Schritt 5: Überarbeitungen (inklusive: 2 Runden)",
+    "Jedes Projekt umfasst zwei Revisionsrunden (eine Revisionsrunde bedeutet, dass ein gebündelter Satz von Änderungen zusammen gesendet wird – nicht jeweils eine einzelne Änderung). Die erste Runde umfasst normalerweise Rahmen, Beleuchtung und Materialien; die zweite verfeinert die Details. Zusätzliche Runden werden als <a href=\"/services\"><strong>zusätzliche Leistung</strong></a> vereinbart – weshalb ein früh festgelegtes Briefing sowohl Zeit als auch Aufwand spart.",
+    "Was macht es schneller – oder langsamer?",
+    "<strong>Schneller:</strong> vollständige Referenzfotos, echte Maße, frühzeitig genehmigte Materialien, ein Entscheidungsträger an Ihrer Seite.",
+    "<strong>Slower:</strong> fehlende Abmessungen, „Über die Farbe entscheiden wir uns später“, neue Aufnahmen nach dem Rendern angefordert und Feedback von fünf Personen gleichzeitig.",
+    "Typische Zeitpläne (als Leitfaden, kein Versprechen)",
+    "<strong>Einzelprodukt, E-Commerce-Paket (Modell + Silobilder):</strong> normalerweise 3–5 Werktage, nachdem wir eine vollständige Beschreibung erhalten haben. Die Uhr beginnt, wenn wir das komplette Briefing haben – Fotos aus allen Blickwinkeln, reale Abmessungen, Farben und Materialien.",
+    "<strong>Möbelstück mit Raumset:</strong> etwa ein bis zwei Wochen.",
+    "<strong>Filmanimation (15–30s):</strong> zwei bis drei Wochen, da Animation und Rendering am meisten Zeit in Anspruch nehmen.",
+    "Der genaue Zeitplan wird im Angebot bestätigt, und zwar vor Beginn der Arbeiten – niemals danach.",
+    "<strong>Benötigen Sie einen Termin, keine Vermutung?</strong> Senden Sie Ihr Produkt und Ihre Frist, und wir bestätigen im Angebot einen tatsächlichen Zeitplan. <a href=\"/contact.html\">Starten Sie ein Projekt</a>."
+  ],
+  "alts": [
+    "3D-Produktionspipeline – vom Entwurf bis zum endgültigen Rendering"
+  ],
+  "title": "Wie lange dauert ein 3D-Modell? (Vom Briefing bis zum endgültigen Rendering)",
+  "excerpt": "Wie lange dauert ein 3D-Modell Schritt für Schritt – Kurzbeschreibung, Modellierung, Materialien, Beleuchtung, Rendering und Überarbeitungen – und was macht es schneller oder langsamer?",
+  "label": "Prozessanleitung · ~2 Minuten"
+}

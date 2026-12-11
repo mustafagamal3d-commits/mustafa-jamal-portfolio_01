@@ -1,0 +1,43 @@
+{
+  "back": "Alle Artikel",
+  "blocks": [
+    "3D-Druckanleitung · ~3 Minuten",
+    "Wie funktioniert 3D-Druck für Produktmarken? (Vom 3D-Modell zum fertigen Teil)",
+    "Der 3D-Druck verwandelt ein digitales 3D-Modell Schicht für Schicht in ein physisches Objekt. Für eine Produktmarke ist es der schnellste Weg, eine echte Version eines Produkts in der Hand zu halten – bevor man sich auf eine Form, einen Produktionslauf oder einen vollständigen Fertigungsauftrag einlässt.",
+    "Wozu 3D-Druck eigentlich da ist",
+    "Der Druck eignet sich am besten für drei Dinge: <strong>Prototypen</strong> (ein reales Objekt, um die Form, die Größe und die Passform der Teile zu überprüfen), <strong>kundenspezifische Teile</strong> (einmalige oder auf Bestellung gefertigte Teile, deren Bearbeitung für die herkömmliche Produktion zu teuer wäre) und <strong>Kleinserien</strong> (eine kurze Auflage, bei der eine Form verwendet wird). würde viel mehr kosten, als der Lauf wert ist).",
+    "Es handelt sich nicht um Massenproduktion. Wenn Sie Tausende identischer Einheiten zu niedrigsten Stückkosten benötigen, ist die traditionelle Fertigung immer noch die richtige Antwort. Das Drucken ist für die Phase davor gedacht – oder für Produkte, bei denen „einige“ die gesamte Bestellung ausmachen.",
+    "Was Sie senden müssen",
+    "Es gibt zwei Ausgangspunkte, und beide sind in Ordnung: <strong>Sie haben bereits ein 3D-Modell</strong> – senden Sie es, und wir prüfen, ob es druckbereit ist, und korrigieren, was nicht. oder <strong>Sie haben noch kein Modell</strong> – senden Sie Fotos aus allen Blickwinkeln und mit den tatsächlichen Abmessungen, und wir erstellen das Modell von Grund auf, genauso wie wir ein Modell für Renderings erstellen.",
+    "Realmaße sind hier nicht optional. Ein Rendering kann in jeder Größe richtig aussehen; Ein gedrucktes Teil muss in die reale Welt passen, daher müssen die Maße real sein.",
+    "Was macht ein Modell druckfertig?",
+    "Ein Modell, das schön gerendert wird, ist nicht automatisch auch ein Modell, das gedruckt werden kann. Bevor eine Datei an den Drucker geht, müssen vier Dinge zutreffen:",
+    "<strong>Wasserdicht</strong> – die Oberfläche weist keine Löcher oder Lücken auf. Ein Drucker benötigt ein geschlossenes, festes Volumen, keine Hülle mit Öffnung.",
+    "<strong>Richtiger Maßstab</strong> – das Modell wird in Originalgröße und in echten Einheiten gebaut. Ein 10-cm-Teil muss mit 10 cm gedruckt werden, nicht mit 10 mm.",
+    "<strong>Wandstärke</strong> – dünne Wände, die auf dem Bildschirm gut aussehen, können beim Drucken einstürzen. Jede Wand benötigt eine Mindeststärke für das Material und den Drucker.",
+    "<strong>Saubere Topologie</strong> – ein sauberes Netz ohne überlappende Flächen oder verstreute Geometrie, sodass die Druckersoftware die Datei fehlerfrei liest.",
+    "Dies ist der Teil des Auftrags, den die meisten Menschen nie sehen, und der darüber entscheidet, ob der Druck beim ersten Versuch funktioniert.",
+    "Der Prozess, Schritt für Schritt",
+    "<strong>Das Modell</strong> – neu gebaut nach Ihren Fotos und Maßen, oder Ihr bestehendes Modell überprüft und repariert.",
+    "<strong>Die STL-Datei</strong> – das Modell wird als STL exportiert, das Dateiformat wird vom Drucker gelesen. Dies ist die Datei, die Sie an jeden Druckdienst senden können.",
+    "<strong>Der print</strong> – der Drucker baut das Teil Schicht für Schicht aus dem von Ihnen gewählten Material auf.",
+    "<strong>Finishing</strong> – Stützmaterial entfernt, Oberflächen gereinigt und geglättet und das Teil anhand der tatsächlichen Abmessungen überprüft.",
+    "Umfang der Leistungen",
+    "<strong>Vorhandenes Modell für den Druck optimieren:</strong> <a href=\"/services\">Geometrie, Wandstärken und Druckbarkeit prüfen und anpassen</a>.",
+    "<strong>Neues druckfertiges Modell, Standardkomplexität:</strong> <a href=\"/services\">das Teil sauber modellieren und für den Druck vorbereiten</a>.",
+    "<strong>Neues druckfertiges Modell, komplex</strong> (bewegliche Teile, feine Details oder ein Innenraum, der gezeigt werden muss): <a href=\"/services\">Modellierung und Druckvorbereitung für den anspruchsvolleren Aufbau</a>.",
+    "Umfang und Angebot werden bestätigt, bevor mit den Arbeiten begonnen wird – niemals danach.",
+    "Wann Drucken Sinn macht – und wann nicht",
+    "<strong>Drucken ist die richtige Wahl, wenn</strong> Sie benötigen einen Prototyp zum Testen oder um ihn einem Käufer zu zeigen, das Teil ist kundenspezifisch oder in Kleinserie gefertigt, oder Sie benötigen ein physisches Muster, bevor Sie eine Form bestellen.",
+    "<strong>Es ist nicht die richtige Entscheidung, wenn</strong> Sie Tausende von Einheiten benötigen, das Teil aus einem Material hergestellt werden muss, das kein Drucker anbietet, oder wenn die Stückkosten bei Volumen wichtiger sind als die Geschwindigkeit. In diesem Fall hilft immer noch das gleiche 3D-Modell – es ist die Datei, mit der der Hersteller arbeitet, und sie liefert Ihnen die Renderings für die Produktseite, während die eigentliche Produktion vorbereitet wird.",
+    "Was Sie bekommen",
+    "Die Dateien gehören Ihnen: die STL-Datei, die überall gedruckt werden kann, sowie das Quell-3D-Modell. Und da das Modell in realen Abmessungen erstellt wurde, kann dieselbe Datei für fotorealistische Renderings und für AR wiederverwendet werden – der Prototyp, die Produktseite und die „Sehen Sie es in Ihrem Zimmer“-Ansicht können alle aus einem Modell stammen.",
+    "<strong>Haben Sie ein Teil, das Sie in den Händen halten möchten?</strong> Senden Sie Ihr Modell oder Ihre Fotos und Maße und wir bestätigen Ihnen, ob es druckfertig ist und was es kostet – bevor mit der Arbeit begonnen wird. <a href=\"/contact\">Starten Sie ein Projekt</a>."
+  ],
+  "alts": [
+    "3D-Drucker druckt einen weißen Prototyp"
+  ],
+  "title": "Wie funktioniert 3D-Druck für Produktmarken? (Vom 3D-Modell zum fertigen Teil)",
+  "excerpt": "Wie funktioniert 3D-Druck für eine Produktmarke – was soll gesendet werden, was macht ein Modell druckfertig, welcher Umfang ist nötig und was erhält man am Ende?",
+  "label": "3D-Druckanleitung · ~3 Minuten"
+}

@@ -1,0 +1,38 @@
+{
+  "back": "Tüm makaleler",
+  "blocks": [
+    "Mobilya Rehberi · ~3 dakika",
+    "Mobilya 3D Render'ları: Katalog Görselleri ve Oda Takımları - Markanızın Gerçekte İhtiyaç Duyduğu Şey",
+    "Her mobilya markasının ürünlerinin görsellerine ihtiyacı vardır. Soru hiçbir zaman görsellerin alınıp alınmayacağı değildir; önemli olan ne tür bir görsel olduğudur: sade bir arka plan üzerinde temiz katalog görselleri, stil sahibi oda takımları veya her ikisi. Farklı işler yapıyorlar, farklı tutarlara mal oluyorlar ve çoğu marka sonunda her ikisine de ihtiyaç duyuyor; ancak aynı nedenden dolayı değil.",
+    "İki teslimatın açıklaması",
+    "<strong>Katalog resimleri (silo resimleri)</strong> — alıcının onu yargılaması gereken önden ve açılardan, net bir arka plan üzerinde tek başına parça. Yer yok, stil yok, ürünle rekabet eden hiçbir şey yok.",
+    "<strong>Oda setleri (yaşam tarzı görselleri)</strong> — ışığı, zemini ve etrafındaki nesneleri içeren, tarz sahibi bir odadaki parça. Alıcı, kanepeyi boşlukta değil, oturma odasında görüyor.",
+    "Her ikisi de aynı 3D modelden geliyor. En önemli nokta da budur: Bir kez gerçek boyutlarda inşa edilen bir model, her iki tür görüntüyü de üretir ve daha sonra aynı model AR için kullanılabilir.",
+    "Katalog görselleri ne işe yarar?",
+    "Katalog görselleri çalışan görsellerdir. Ürün sayfasına, fiyat listesine, ticari kataloglara ve alıcının bir parçayı diğeriyle karşılaştırdığı her yere giderler.",
+    "Onların işi tutarlılıktır. Bütün bir seri - on kanepe veya yirmi sandalye - aynı şekilde, aynı açıda, aynı ışıkta işlenmiş, böylece alıcı bunları adil bir şekilde karşılaştırabilir ve marka tek bir marka gibi görünür. Bu tutarlılık, çeşitli aralıklardaki gerçek fotoğraflarda neredeyse imkansızdır çünkü her çekim gününde farklı ışık vardır; 3D ile yerleşiktir.",
+    "Oda takımları ne içindir",
+    "Oda takımları görünümü satıyor. Hiç kimse beyaz zemin üzerindeki siluetini beğendiği için kanepe satın almıyor; onu zaten oturma odasında görebildikleri için satın alıyorlar.",
+    "Oda takımları web sitesinin kahramanı, sosyal medyada, arama defterlerinde ve reklamlarda yer alıyor. Bunlar, birinin kaydırmayı bırakıp hayal etmeye başlamasını sağlayan görüntülerdir. Ayrıca daha sessiz bir iş yapıyorlar: ölçek gösteriyorlar. Bir masanın yanındaki sandalye, bir kilim ve bir lamba, alıcıya, hiçbir boyut çizgisinin asla anlatamayacağı bir şekilde, onun gerçekte ne kadar büyük olduğunu anlatır.",
+    "Her birinin kapsamı nedir?",
+    "<strong>Katalog görselleri:</strong> <a href=\"/services\">parçanın sade bir arka planda, karşılaştırmaya uygun açılarla gösterildiği görseller</a>.",
+    "<strong>Oda seti:</strong> <a href=\"/services\">parçanın ışık, zemin ve çevre öğeleriyle tarz sahibi bir odada gösterildiği yaşam tarzı görseli</a>.",
+    "Kapsam, iş başlamadan önce teklifte onaylanır; daha sonra değil.",
+    "Parça başına kaç görsele ihtiyacınız var?",
+    "Tek parça için yararlı bir başlangıç noktası: <strong>katalog</strong> için önden görünüm, üç çeyrek görünüm ve malzemenin veya doğramanın ayrıntılı çekimi — \"Tam olarak neye benziyor?\" sorusunu yanıtlayan açılar. <strong>roomset</strong> için, alıcılarınızın gerçekte yaşadığı tarzda bir kahraman imajı.",
+    "Parçanın seçenekleri olduğunda (iki kumaş, üç yüzey) veya bir görselin iki işi yapması gerektiğinde, örneğin hem bir web sitesi kahramanı hem de kare bir sosyal gönderi olarak çalışması gereken bir oda takımı olduğunda bu sayı artar. Sayımı (ve maliyeti) düşük tutmanın yolu, çekimlere ilk görseller geldikten sonra değil, iş başlamadan önce karar vermektir.",
+    "Ne gönderilecek",
+    "Herhangi bir 3D projeyle aynı özet: gerçek boyutlar, malzemeler ve kaplamalar ve parçanın tüm açılardan referans fotoğrafları. Bir oda takımı için bir şey daha ekleyin: alıcılarınızın yaşadığı odanın tarzı - çünkü Kahire'deki bir daire için tasarlanmış bir oda takımı ile Londra'daki bir daire için tasarlanmış bir oda takımı, aynı kanepeyle bile iki farklı görüntüdür. <a href=\"/blog/how-long-does-a-3d-model-take\">Bir modelin ne kadar süreceği</a> çoğunlukla bu özetin ne kadar eksiksiz olduğuna bağlıdır.",
+    "Nasıl bağlanır: tek model, her yerde",
+    "Her iki ürün de aynı modelden geldiğinden, katalog ve oda takımı hiçbir zaman birbiriyle çelişmez; kumaş, oranlar ve renk her ikisinde de aynıdır çünkü ikisi de aynı nesnedir.",
+    "Ve aynı model daha da ileri gidiyor. İçine yerleştirilebilir <a href=\"/blog/what-is-ar-how-does-it-increase-furniture-sales\">AR, müşterinin satın almadan önce kanepeyi kendi odasında görmesini sağlar</a>. Ve bu işin özü <a href=\"/services\">Tek Model, Her Yerde paket</a> kapsamıdır: bir 3D model, 5 silo görüntüsü, 1 yaşam tarzı görüntüsü, AR için GLB ve USDZ dosyaları ve 15 saniyelik döngüsel video. Markanın sattığı her yerde çalışan, bir kez üretilmiş tek bir model.",
+    "<strong>Hangisine ihtiyacınız olduğundan emin değil misiniz?</strong> Parçanızı ve görsellerin nerede kullanılacağını gönderin (ürün sayfası, katalog, sosyal medya) ve size katalog görsellerinin mi, oda takımının mı yoksa her ikisinin mi doğru karar olduğunu dürüstçe söyleyelim. <a href=\"/contact\">Bir proje başlatın</a>."
+  ],
+  "alts": [
+    "Şık bir oturma odası ortamında gösterilen kanepe",
+    "Tarzlandırılmış bir odada 3 boyutlu mobilya görselleştirmesi"
+  ],
+  "title": "Mobilya 3D Render'ları: Katalog Görselleri ve Oda Takımları - Markanızın Gerçekte İhtiyaç Duyduğu Şey",
+  "excerpt": "Mobilya kataloğu görselleri veya oda takımları - her birinin ne işe yaradığı, her birinin maliyeti, parça başına kaç görsele ihtiyacınız olduğu ve her ikisine de ne zaman ihtiyacınız olduğu.",
+  "label": "Mobilya Rehberi · ~3 dakika"
+}

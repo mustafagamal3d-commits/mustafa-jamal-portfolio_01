@@ -1,0 +1,38 @@
+{
+  "back": "Tutti gli articoli",
+  "blocks": [
+    "Guida ai mobili · ~3 minuti",
+    "Rendering 3D di mobili: immagini del catalogo e set di stanze: ciò di cui ha effettivamente bisogno il tuo marchio",
+    "Ogni marchio di mobili ha bisogno delle immagini dei suoi prodotti. La domanda non è mai se ottenere dei rendering: è di che tipo: immagini di catalogo pulite su uno sfondo semplice, set di stanze in stile o entrambi. Svolgono lavori diversi, costano importi diversi e la maggior parte dei marchi finisce per aver bisogno di entrambi, ma non per lo stesso motivo.",
+    "I due risultati finali, spiegati",
+    "<strong>Immagini del catalogo (immagini silo)</strong>: il pezzo da solo, su uno sfondo pulito, dalla parte anteriore e dalle angolazioni di cui un acquirente ha bisogno per giudicarlo. Nessuno spazio, nessuno stile, niente che possa competere con il prodotto.",
+    "<strong>Roomset (immagini lifestyle)</strong> — l'elemento in una stanza in stile, con luce, pavimento e oggetti circostanti. L'acquirente vede il divano in un soggiorno, non un divano nel vuoto.",
+    "Entrambi provengono dallo stesso modello 3D. Questo è il punto che conta di più: un modello, costruito una volta a dimensioni reali, produce entrambi i tipi di immagine e, successivamente, lo stesso modello può essere utilizzato per l’AR.",
+    "A cosa servono le immagini del catalogo",
+    "Le immagini del catalogo sono le immagini di lavoro. Vanno sulla pagina del prodotto, nel listino prezzi, nel catalogo commerciale e ovunque l'acquirente confronti un pezzo con un altro.",
+    "Il loro lavoro è la coerenza. Un'intera gamma - dieci divani o venti sedie - resa allo stesso modo, con la stessa angolazione, sotto la stessa luce, in modo che l'acquirente possa confrontarli equamente e il marchio sembri un unico marchio. Questa coerenza è quasi impossibile con la fotografia reale su tutta la gamma, perché ogni giorno di riprese ha una luce diversa; con il 3D è integrato.",
+    "A cosa servono le camere?",
+    "Le camere vendono il look. Nessuno compra un divano perché gli piace la sua silhouette su uno sfondo bianco, lo compra perché lo può già vedere nel salotto di casa.",
+    "I roomset compaiono sul sito Hero, sui social media, nei lookbook e nelle pubblicità. Sono le immagini che fanno sì che qualcuno smetta di scorrere e inizi a immaginare. Fanno anche un lavoro più silenzioso: mostrano le dimensioni. Una sedia accanto a un tavolo, un tappeto e una lampada dicono all'acquirente quanto è grande realmente, in un modo che nessuna linea dimensionale potrà mai fare.",
+    "Che cosa comprende ciascuna opzione",
+    "<strong>Immagini per il catalogo:</strong> il pezzo da solo, su sfondo pulito e con angolazioni coerenti in tutta la gamma (vedi i <strong><a href=\"/services\">servizi</a></strong>).",
+    "<strong>Roomset:</strong> il pezzo inserito in un ambiente arredato, con architettura, luce e oggetti di supporto costruiti intorno a lui (vedi i <strong><a href=\"/services\">servizi</a></strong>).",
+    "Ambito, materiali da consegnare e tempi sono confermati nel preventivo, prima dell'inizio dei lavori, mai dopo.",
+    "Quante immagini ti servono per pezzo",
+    "Un utile punto di partenza per un pezzo: per il <strong>catalogare</strong>, una vista frontale, una vista di tre quarti e una ripresa dettagliata del materiale o della falegnameria: gli angoli che rispondono \"che aspetto ha esattamente?\" Per il <strong>set di stanze</strong>, un'immagine emblematica, nello stile in cui vivono effettivamente i tuoi acquirenti.",
+    "Il numero sale quando il pezzo ha delle opzioni – due tessuti, tre finiture – o quando un’immagine deve svolgere due lavori, ad esempio un set di stanze che deve funzionare sia come eroe del sito web che come post sociale quadrato. Il modo per contenere il conteggio (e il costo) è decidere gli scatti prima dell'inizio del lavoro, non dopo che sono arrivati ​​i primi render.",
+    "Cosa inviare",
+    "Lo stesso brief di qualsiasi progetto 3D: dimensioni reali, materiali e finiture, e foto di riferimento del pezzo da tutte le angolazioni. Per un set di stanze, aggiungi un'altra cosa: lo stile della stanza in cui vivono i tuoi acquirenti, perché un set di stanze progettato per un appartamento al Cairo e un set di stanze progettato per un appartamento a Londra sono due immagini diverse, anche con lo stesso divano al loro interno. <a href=\"/blog/how-long-does-a-3d-model-take\">Quanto tempo impiega un modello</a> dipende principalmente da quanto è completo questo brief.",
+    "Come si connette: un modello, ovunque",
+    "Poiché entrambi i risultati provengono da un modello, il catalogo e il set della stanza non sono mai in disaccordo tra loro: il tessuto, le proporzioni e il colore sono gli stessi in entrambi, perché sono lo stesso oggetto.",
+    "E lo stesso modello va oltre. Può essere posizionato in <a href=\"/blog/what-is-ar-how-does-it-increase-furniture-sales\">AR, così il cliente vede il divano nella propria stanza prima di acquistare</a>. Ed è il nucleo del pacchetto <a href=\"/services\">One Model, Everywhere</a>: un modello 3D, 5 immagini silo, 1 immagine lifestyle, file GLB e USDZ per la realtà aumentata e un video in loop di 15 secondi. Un modello, costruito una volta, utilizzabile ovunque il marchio venda.",
+    "<strong>Non sai quale ti serve?</strong> Invia il tuo pezzo e dove verranno utilizzate le immagini (pagina del prodotto, catalogo, social) e ti diremo onestamente se le immagini del catalogo, un set di stanze o entrambi sono la scelta giusta. <a href=\"/contact\">Avvia un progetto</a>."
+  ],
+  "alts": [
+    "Divano proposto in un ambiente living in stile",
+    "Visualizzazione 3D dell'arredo in una stanza in stile"
+  ],
+  "title": "Rendering 3D di mobili: immagini del catalogo e set di stanze: ciò di cui ha effettivamente bisogno il tuo marchio",
+  "excerpt": "Immagini o set di stanze del catalogo di mobili: a cosa serve ciascuno, quanto costa, quante immagini ti servono per pezzo e quando ti servono entrambe.",
+  "label": "Guida ai mobili · ~3 minuti"
+}

@@ -1,0 +1,32 @@
+{
+  "back": "Tous les articles",
+  "blocks": [
+    "Guide du configurateur de produit · ~2 minutes",
+    "Qu'est-ce qu'un configurateur de produit et quand est-il rentable ?",
+    "Un configurateur de produit est un modèle 3D en direct intégré à votre page produit. Le client le fait pivoter, change la couleur, échange le matériau, ajoute ou supprime des pièces – et voit le prix mis à jour au fur et à mesure (lorsque la logique de tarification fait partie de la construction). Ce n'est pas une vidéo. Il s'agit du produit lui-même, configurable en temps réel, dans le navigateur.",
+    "<strong>Essayez-le en direct :</strong>, le service Configurateur de produits sur la page Services affiche la démo en direct : modifiez vous-même la couleur et le matériau du canapé, directement dans le navigateur. Un modèle 3D en direct, pas une vidéo. <a href=\"/services#service-configurator\">Essayez la démo du configurateur en direct</a>.",
+    "Ce que le client obtient",
+    "<strong>Control.</strong> Au lieu de faire défiler 40 photos de 40 variantes, le client construit sa propre version : le canapé en velours vert, la montre au cadran noir, la machine au moteur plus gros. Les gens apprécient ce qu’ils ont contribué à créer et sont plus susceptibles de l’acheter.",
+    "<strong>Réponse sans vous envoyer d'e-mail.</strong> \"Est-ce qu'il existe en noyer ?\" \"A quoi ressemble la finition mate ?\" Le configurateur répond instantanément, à 2 heures du matin, sans commercial.",
+    "Ce que la marque obtient",
+    "<strong>Moins de questions répétitives.</strong> Chaque variante de question à laquelle répond le configurateur est un e-mail d'assistance qui n'arrive jamais et un client qui ne quitte jamais la page pour « y réfléchir ».",
+    "<strong>Cleaner quotes.</strong> Pour les produits B2B et les produits coûteux, le configurateur peut produire une spécification configurée exacte — de sorte que votre équipe commerciale cite la version réelle, pas une supposition.",
+    "<strong>Un modèle, chaque canal.</strong> Le même modèle 3D alimente le configurateur, les photos du produit, la vue <a href=\"/blog/what-is-ar-how-does-it-increase-furniture-sales.html\">AR</a> et l'animation. Vous créez un modèle principal une fois, puis une version optimisée pour chaque utilisation : le modèle de rendu pour les images fixes, le modèle en temps réel pour le configurateur et les fichiers AR pour la page produit. L'optimisation pour l'utilisation de l'AR et du configurateur est une étape distincte, non incluse gratuitement dans le prix du modèle.",
+    "Quand est-ce que ça s’amortit ?",
+    "Un configurateur a du sens lorsqu'au moins l'un de ces éléments est vrai :",
+    "<strong>Yotre produit a de vraies variantes</strong> — couleurs, matériaux, tailles ou modules complémentaires. S’il n’existe qu’une seule version, vous n’en avez pas besoin.",
+    "<strong>Yotre produit est cher</strong> — meubles, machines, montres, cuisines. Plus le ticket est élevé, plus un client confiant et intéressé a de la valeur.",
+    "<strong>Votre équipe commerciale passe des heures sur des questions de configuration</strong> — le configurateur lui enlève ce travail.",
+    "<strong>Vous vendez en ligne et vos retours sont liés à une variante</strong> : mauvaise couleur, mauvaise finition. Un client qui l’a configuré lui-même se plaint rarement que ce n’est pas ce qu’il a commandé.",
+    "Si aucun de ces éléments ne s’applique, un bon ensemble de rendus 3D vous sera plus utile, pour moins d’argent.",
+    "Ce qu’il faut prévoir",
+    "Chez MJ Studio, un <a href=\"/services#service-configurator\"><strong>configurateur de produit</strong></a> peut porter sur un seul produit configurable. Le <a href=\"/services#service-configurator\">configurateur</a> lui-même comprend la visionneuse 3D en direct, le changement de couleur et de matériau et les spécifications configurées. Si le modèle 3D n’existe pas encore, il est construit en premier (voir la page <a href=\"/services\">Services</a>). Les <strong><a href=\"/services#service-configurator\">configurateurs en plusieurs parties</a></strong> et les <strong><a href=\"/services#service-configurator\">systèmes complexes avec de nombreuses options interdépendantes</a></strong> demandent un périmètre plus large. Celui-ci dépend du nombre de pièces modifiées, du nombre de matériaux présents et de l’inclusion ou non d’une logique de configuration et de demande de devis.",
+    "<strong>Vous ne savez pas si votre produit en a besoin ?</strong> Envoyez le produit et vos variantes, et nous vous dirons honnêtement si un configurateur est rentable ou si les rendus suffiront. <a href=\"/services#service-configurator\">Voir le configurateur de produit</a> ou <a href=\"/contact.html\">démarrer un projet</a>."
+  ],
+  "alts": [
+    "Configurateur de produits 3D interactif — changez les couleurs et les matériaux en direct"
+  ],
+  "title": "Qu'est-ce qu'un configurateur de produit et quand est-il rentable ?",
+  "excerpt": "Un configurateur de produit 3D permet aux clients de concevoir leur propre produit sur votre site Web : couleurs, matériaux, pièces. Voici ce qu’il faut prévoir et quand cela en vaut la peine.",
+  "label": "Guide du configurateur de produit · ~2 minutes"
+}
